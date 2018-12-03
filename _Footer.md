@@ -1,1 +1,1 @@
-_See something missing? Have tips to share? Start a thread in the [discussion forum](http://filecoin1.trydiscourse.com/c/filecoin-resources), and we'll follow up as soon as possible. (If you have write permission in this repo, feel free to edit directly.)_
+_See something missing? Have tips to share? Start a thread in the [discussion forum](https://discuss.filecoin.io), and we'll follow up as soon as possible. (If you have write permission in this repo, feel free to edit directly.)_
