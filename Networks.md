@@ -13,7 +13,7 @@ At the moment, **this is the network to use for development and testing**. Nodes
 - Prometheus Endpoint: http://nightly.kittyhawk.wtf:9082/metrics
 - Connected Nodes PeerID's: http://nightly.kittyhawk.wtf:9082/nodes
 
-The [Getting Started](2.-Getting-Started) page contains
+The [Getting Started](Getting-Started) page contains
 instructions for connecting your nodes to this network.
 
 ### Test (for Infra)

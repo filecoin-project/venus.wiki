@@ -32,7 +32,7 @@ Make sure that the deps step ran successfully. If for example you are on a Mac a
 If you encounter a rust compiler error, i.e. ` cargo build --release --all --manifest-path proofs/rust-proofs/Cargo.toml' failed:` try updating rust to the latest version with `rustup update`.
 
 * **Error while running install<br />**
-If you encounter an error while running install, i.e. `/System/Library/Frameworks//Security.framework/Security are out of sync. Falling back to library file for linking`, this may be due to outdated installs. Reinstall Go via the [installer](https://golang.org/doc/install). Then remove filecoin (`rm -rf ./go-filecoin`) and [reinstall it](https://github.com/filecoin-project/go-filecoin/wiki/2.-Getting-Started).
+If you encounter an error while running install, i.e. `/System/Library/Frameworks//Security.framework/Security are out of sync. Falling back to library file for linking`, this may be due to outdated installs. Reinstall Go via the [installer](https://golang.org/doc/install). Then remove filecoin (`rm -rf ./go-filecoin`) and [reinstall it](Getting-Started).
 
 ### Miner create fails
 

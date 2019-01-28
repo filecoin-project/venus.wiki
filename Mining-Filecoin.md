@@ -26,7 +26,7 @@ In the current implementation, we focus mostly on storage miners. A storage mine
 
 ## Start mining
 
-After you `init` the Filecoin node and run the go-filecoin daemon, you can create a miner. By default, Filecoin nodes are not set up to mine. (See [Getting Started](https://github.com/filecoin-project/go-filecoin/wiki/2.-Getting-Started) for how to initialize a Filecoin node).
+After you `init` the Filecoin node and run the go-filecoin daemon, you can create a miner. By default, Filecoin nodes are not set up to mine. (See [Getting Started](Getting-Started) for how to initialize a Filecoin node).
 
 1. Export the default wallet address that will own the miner into a shell variable:
     ```shell
@@ -102,7 +102,7 @@ go-filecoin id
 
 The output of the command is one or more `multiaddr`. The relevant `multiaddr` is the one that includes your external IP address, _not_ 127.0.0.1. For example, your multi-address could look like: `/ip4/10.4.152.237/tcp/6000/ipfs/QmQsWvXXdXY8UtX4zyL6hKyoCeG5n5v97FoQ8NBWozNW7b`.
 
-Once you send the storage client your `multiaddr`, they can [connect to it](https://github.com/filecoin-project/go-filecoin/wiki/2.-Getting-Started#connect-to-another-filecoin-cluster-or-peer) and propose a storage deal.
+Once you send the storage client your `multiaddr`, they can [connect to it](Getting-Started#connect-to-another-filecoin-cluster-or-peer) and propose a storage deal.
 
 ## Stop mining
 

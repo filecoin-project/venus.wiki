@@ -62,14 +62,14 @@ go run ./build/*.go install
     ```
     This should return "My peer ID is `<peerID>`", where `<peerID>` is a long [CID](https://github.com/filecoin-project/specs/blob/master/definitions.md#cid) string starting with "Qm".
 
-🎉 Woohoo! You are now running a Filecoin node and connected to the network. This is the anatomy of a basic node (plus a miner, which you'll create in the next step, [Mining Filecoin](3.-Mining-Filecoin)):
+🎉 Woohoo! You are now running a Filecoin node and connected to the network. This is the anatomy of a basic node (plus a miner, which you'll create in the next step, [Mining Filecoin](Mining-Filecoin)):
 [[/images/getting-started-node-diagram.png|Diagram of a single node and its components]]
 
 _Note: The daemon is now running indefinitely in its own Terminal (`Ctrl + C` to quit). To run other `go-filecoin` commands, you'll need to open a second Terminal tab or window (`Cmd + T` on Mac)._
 
 <!--You may need to allow incoming connects (click "Allow" on any dialog boxes that pop up). It may take several minutes (2-5 minutes) for your node to sync the existing blockchain before it can connect._-->
 
-_Need help? See [Troubleshooting & FAQ](https://github.com/filecoin-project/go-filecoin/wiki/8.-Troubleshooting-&-FAQ) or [#fil-dev on Matrix chat](https://riot.im/app/#/room/#fil-dev:matrix.org)._
+_Need help? See [Troubleshooting & FAQ](Troubleshooting-&-FAQ) or [#fil-dev on Matrix chat](https://riot.im/app/#/room/#fil-dev:matrix.org)._
 
 ## Name your Filecoin node
 
@@ -88,7 +88,7 @@ By default, nodes are referenced by long, alphanumeric node IDs. You can give yo
 
 ## Start streaming activity from your node
 
-We have a couple of awesome visualization tools to understand what's happening on the Filecoin network: the [Filecoin dashboard](https://github.com/filecoin-project/go-filecoin/wiki/5.-Dashboard) and [block explorer](https://github.com/filecoin-project/go-filecoin/wiki/6.-Block-explorer). 
+We have a couple of awesome visualization tools to understand what's happening on the Filecoin network: the [Filecoin dashboard](Dashboard) and [block explorer](Block-Explorer). 
 
 To see your node on the Dashboard, you'll need to opt in to streaming your node's logs. Open a new Terminal window and run:
 ```Shell
@@ -135,4 +135,4 @@ go-filecoin ping <peerID>
 # This will continuously ping the peer and display the time it takes for the signal to travel back (pong).
 ```
 
-🎉 Congrats, you're now connected to Filecoin AND can begin mining or storing data on the Filecoin network! Next, choose your adventure: [Mining Filecoin](3.-Mining-Filecoin) or [Storing Data](https://github.com/filecoin-project/go-filecoin/wiki/4.-Storing-on-Filecoin).
+🎉 Congrats, you're now connected to Filecoin AND can begin mining or storing data on the Filecoin network! Next, choose your adventure: [Mining Filecoin](Mining-Filecoin) or [Storing Data](Storing-on-Filecoin).

@@ -8,7 +8,7 @@ Filecoin is designed to solve this key problem by providing a system of persiste
 
 #### In short: IPFS addresses and moves content; Filecoin is the missing incentive layer.
 
-👉 Ready to dive in? You can jump straight to [Getting Started](https://github.com/filecoin-project/go-filecoin/wiki/2.-Getting-Started). Or, to learn more about Filecoin architecture, keep reading...
+👉 Ready to dive in? You can jump straight to [Getting Started](Getting-Started). Or, to learn more about Filecoin architecture, keep reading...
 
 ## Architecture Overview
 

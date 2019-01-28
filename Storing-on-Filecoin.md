@@ -15,7 +15,7 @@ This guide will show you how to store data on Filecoin by making storage deals w
 
 Because Filecoin is a decentralized storage marketplace, storage clients (our term for anyone who wants to store data on the Filecoin network) propose storage deals with storage miners that they feel can meet their storage needs. Once a storage client has proposed a deal, the miner can choose to accept or reject that deal. The client then sends over the data, and the storage deal officially begins!
 
-In order to run the remainder of these commands, make sure you have Filecoin installed and running. See [Getting Started](https://github.com/filecoin-project/go-filecoin/wiki/2.-Getting-Started) for more information.
+In order to run the remainder of these commands, make sure you have Filecoin installed and running. See [Getting Started](Getting-Started) for more information.
 
 ## Test Filecoin with sample data
 
@@ -145,4 +145,4 @@ go-filecoin wallet addrs lookup <minerAddress>
 go-filecoin retrieval-client retrieve-piece <minerPeerID> <CID>
 ```
 
-Congratulations! You have now walked through several of the client commands available on Filecoin. Let us know if you have any questions by hitting us up on Matrix (#fil-chat) or the [community forum](https://discuss.filecoin.io/). You can also take a look at our [Troubleshooting & FAQs page](https://github.com/filecoin-project/go-filecoin/wiki/6.-Troubleshooting-&-FAQ).
+Congratulations! You have now walked through several of the client commands available on Filecoin. Let us know if you have any questions by hitting us up on Matrix (#fil-chat) or the [community forum](https://discuss.filecoin.io/). You can also take a look at our [Troubleshooting & FAQs page](Troubleshooting-&-FAQ).
