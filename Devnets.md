@@ -1,10 +1,10 @@
-There are a couple of Filecoin networks running for development and testing.
+There are a couple of Filecoin devnets running for development and testing.
 
 ## Devnets 
 
 ### Nightly
 
-At the moment, **this is the network to use for development and testing**. Nodes are deployed from master by CI every day at 0600 UTC. 
+At the moment, **this is the devnet to use for development and testing**. Nodes are deployed from master by CI every day at 0600 UTC. 
 
 - Faucet: http://nightly.kittyhawk.wtf:9797/
 - Dashboard: http://nightly.kittyhawk.wtf:8010/
@@ -29,7 +29,7 @@ is for people working on infra. You should probably avoid it unless that describ
 - Connected Nodes PeerID's: http://test.kittyhawk.wtf:9082/nodes
 
 ## Configuration
-Both the Test and Nightly devenets run with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 127 bytes of a sector. Because of this users connecting to the cluster must:
+Both the Test and Nightly devnets run with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 127 bytes of a sector. Because of this users connecting to the cluster must:
 
 - Set `FIL_USE_SMALL_SECTORS=true` before starting the daemon, else risk experiencing undefined behavior.
 - Only store files that are <= 127 bytes.
