@@ -38,7 +38,7 @@ To get an idea of the state of each network, you can visit the network dashboard
 Once the page is loaded, wait about 5 to 10 seconds for heartbeats to arrive. A healthy
 network should show at least 5 nodes with the nickname "boot".
 
-Each network is setup to mine a new block about every 30 seconds. If the "Last Block" column
+Each network is set up to mine a new block about every 30 seconds. If the "Last Block" column
 on the far right remains blank, or the number increments far beyond the 30 second mining time,
 this indicates that the network is no longer mining, or is not mining at the desired rate.
 
