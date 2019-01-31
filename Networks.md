@@ -31,7 +31,7 @@ is for people working on infra. You should probably avoid it unless that describ
 - Connected Nodes PeerID's: http://test.kittyhawk.wtf:9082/nodes
 
 ## Configuration
-Both the Test and Nightly networks run with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 127 bytes of a sector. Because of this users connecting to the cluster must:
+Both the Test and Nightly networks run with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 127 bytes of a sector. Because of this, users connecting to the these networks must:
 
 - Set `FIL_USE_SMALL_SECTORS=true` before starting the daemon, else risk experiencing undefined behavior.
 - Only store files that are <= 127 bytes.
