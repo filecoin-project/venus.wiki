@@ -1,4 +1,4 @@
-There are a couple of Filecoin devnets running for development and testing.
+There are a couple of Filecoin developer networks running for development and testing.
 
 ## Devnets 
 
