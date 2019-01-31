@@ -101,16 +101,15 @@ Before Filecoin nodes can participate in the marketplace, they will need some st
 During early testing, you can obtain mock FIL from the Filecoin faucet. The "faucet" is thusly named because it drips (or pours) FIL into those who stick their wallets under it. Using mock FIL allows for preliminary testing of market dynamics without the requirement for any money to actually change hands.
 
 All balances of FIL are stored in wallets. When a node is newly created, it will have a Filecoin wallet with a balance of 0 FIL.
-1. Fetch your wallet address into a variable for future convenience:
-    ```Shell
-    export WALLET_ADDR=`go-filecoin wallet addrs ls`
-    ```
 1. Let's get you some FIL. Get your wallet address:
     ```Shell
     go-filecoin wallet addrs ls
     ```
-1. The output should be a long alphanumeric string. Go to the Nightly Cluster faucet at [http://nightly.kittyhawk.wtf:9797](http://nightly.kittyhawk.wtf:9797) and submit that wallet address. It should take around the time it takes to mine one block (~30s to a minute) for the FIL to land in your wallet. Or, tap the faucet from the command line:
+1. The output should be a long alphanumeric string. Go to the Nightly Cluster faucet at [http://nightly.kittyhawk.wtf:9797](http://nightly.kittyhawk.wtf:9797) and submit that wallet address. It should take around the time it takes to mine one block (~30s to a minute) for the FIL to land in your wallet.
+
+1. Or, tap the faucet from the command line:
     ```Shell
+    export WALLET_ADDR=`go-filecoin wallet addrs ls`    # fetch your wallet address into a handy variable
     curl -X POST -F "target=${WALLET_ADDR}" "http://nightly.kittyhawk.wtf:9797/tap"
     ```
 1. To verify that the FIL has landed in your wallet, check your wallet balance:
