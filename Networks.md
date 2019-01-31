@@ -1,6 +1,6 @@
 There are currently 2 Filecoin developer networks (aka devnets) available for development and testing.
 
-Both are subject to _**frequent downtimes**_ for a variety of reasons, including bugs, breaking changes, or the polar vortex ⛄. When possible, we announce planned downtime in the [community chat](https://github.com/filecoin-project/community#chat), but there is no [SLA](https://en.wikipedia.org/wiki/Service-level_agreement). Later in Q1 2019, we plan to add an additional developer network with improved stability.
+Both are subject to _**frequent downtimes**_ for a variety of reasons, including bugs, breaking changes, or the polar vortex ⛄. There is no [SLA](https://en.wikipedia.org/wiki/Service-level_agreement); until we have a status page, please ping in [#fil-chat](https://github.com/filecoin-project/community#chat) if you would like to confirm status. Later in Q1 2019, we plan to add an additional developer network with improved stability.
 
 ### Nightly
 
