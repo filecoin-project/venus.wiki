@@ -78,7 +78,7 @@ Let's submit an ask order!
 
 1. Add an ask. In this example, let's say we want to ask for a price of 2.5 FIL, and let the ask be valid for 5 blocks, with gas price and limit set to a hypothetical value of zero:
     ```shell
-    go-filecoin miner add-ask --from=$MINER_OWNER_ADDR $MINER_ADDR 2.5 5 --price=0 --limit=0 # output: CID of the ask
+    go-filecoin miner add-ask --from=$MINER_OWNER_ADDR $MINER_ADDR 2.5 5 --price=0 --limit=300 # output: CID of the ask
     ```
 1. Once you have placed the _ask order_, you can wait for the block containing your ask to be mined (which should take around 30 seconds), and then check `client list-asks` to confirm that your ask has been added. This outputs nicely formatted JSON objects with 'price', 'size', 'owner', and 'id' (the index of the ask in the orderbook) fields:
     ```Shell
