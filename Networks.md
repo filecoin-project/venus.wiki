@@ -1,6 +1,8 @@
-## Developer Networks (Devnets) 
+## Networks
 
-There are a couple of Filecoin developer networks running for development and testing.
+There are currently 2 Filecoin developer networks (aka devnets) available for development and testing.
+
+Both are subject to _**frequent downtimes and breaking changes**_. When possible, we announce planned downtime in the [community chat](https://github.com/filecoin-project/community#chat). In late Q1 2019, we plan to add an additional developer network with less frequent downtime.
 
 ### Nightly
 
