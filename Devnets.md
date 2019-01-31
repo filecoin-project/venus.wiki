@@ -1,10 +1,10 @@
-There are a couple of Filecoin developer networks running for development and testing.
+## Developer Networks (Devnets) 
 
-## Devnets 
+There are a couple of Filecoin developer networks running for development and testing.
 
 ### Nightly
 
-At the moment, **this is the devnet to use for development and testing**. Nodes are deployed from master by CI every day at 0600 UTC. 
+At the moment, **this is the network to use for development and testing**. Nodes are deployed from master by CI every day at 0600 UTC. 
 
 - Faucet: http://nightly.kittyhawk.wtf:9797/
 - Dashboard: http://nightly.kittyhawk.wtf:8010/
@@ -18,7 +18,7 @@ instructions for connecting your nodes to this network.
 
 ### Test (for Infra)
 
-Deployed via CI by tagging a commit with `redeploy_test_cluster`. **This cluster
+Deployed via CI by tagging a commit with `redeploy_test_cluster`. **This network
 is for people working on infra. You should probably avoid it unless that describes you.**
 
 - Faucet: http://test.kittyhawk.wtf:9797/
@@ -29,7 +29,7 @@ is for people working on infra. You should probably avoid it unless that describ
 - Connected Nodes PeerID's: http://test.kittyhawk.wtf:9082/nodes
 
 ## Configuration
-Both the Test and Nightly devnets run with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 127 bytes of a sector. Because of this users connecting to the cluster must:
+Both the Test and Nightly networks run with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 127 bytes of a sector. Because of this users connecting to the cluster must:
 
 - Set `FIL_USE_SMALL_SECTORS=true` before starting the daemon, else risk experiencing undefined behavior.
 - Only store files that are <= 127 bytes.
@@ -45,4 +45,3 @@ this indicates that the network is no longer mining, or is not mining at the des
 Another indication that a network is not in a healthy state will is the background
 color of the tipset value. If all colors are the same, the nodes are in consensus. Two or more
 colors that persist may indicate that the nodes have fallen out of consensus.
-
