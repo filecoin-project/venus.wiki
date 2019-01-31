@@ -59,7 +59,9 @@ In the Filecoin storage market, miners submit *ask orders* that provide some det
 1. your miner address (created earlier in this tutorial via [Start Mining](#start-mining))
 1. your miner owner address (created automatically when you started the daemon)
 1. the price at which you are willing to sell that much storage (in FIL/MB/month)
-1. the number of blocks for which this asking price is valid.
+1. the number of blocks for which this asking price is valid
+1. price option: the price to pay for each gas unit consumed mining this message (in FIL)
+1. gas limit: max number of gas units to be consumed by this message
 
 Let's submit an ask order!
 
@@ -74,7 +76,7 @@ Let's submit an ask order!
     ```
    _Both of these values can also be found in the `fixtures/gen.json` config file._
 
-1. Add an ask. In this example, let's say we want to ask for a price of 2.5 FIL, and let the ask be valid for 5 blocks:
+1. Add an ask. In this example, let's say we want to ask for a price of 2.5 FIL, and let the ask be valid for 5 blocks, with gas price and limit set to a hypothetical value of zero:
     ```shell
     go-filecoin miner add-ask --from=$MINER_OWNER_ADDR $MINER_ADDR 2.5 5 --price=0 --limit=0 # output: CID of the ask
     ```
