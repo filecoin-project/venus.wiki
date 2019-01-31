@@ -1,5 +1,3 @@
-# Getting Started
-
 This is a step-by-step guide for setting up Filecoin on your computer.
 
 ## Table of Contents
