@@ -1,5 +1,3 @@
-# Storing on Filecoin
-
 This guide will show you how to store data on Filecoin by making storage deals with storage miners.
 
 ## Table of contents
