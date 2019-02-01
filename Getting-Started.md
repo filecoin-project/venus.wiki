@@ -7,7 +7,7 @@ This is a step-by-step guide for setting up Filecoin on your computer.
 * [Name your Filecoin node](#name-your-filecoin-node)
 * [Start streaming activity from your node](#start-streaming-activity-from-your-node)
 * [Get FIL from the Filecoin faucet](#get-fil-from-the-filecoin-faucet)
-* [Connect to another Filecoin cluster or peer](#connect-to-another-filecoin-cluster-or-peer)
+* [Connect to another Filecoin Devnet or peer](#connect-to-another-filecoin-devnet-or-peer)
 
 ## Install Filecoin (and its dependencies)
 
@@ -53,9 +53,9 @@ go run ./build/*.go install
     ```Shell
     rm -rf ~/.filecoin
     ```
-1. Initialize go-filecoin and start the daemon. The `--cluster-nightly` flag connects you to our nightly-built  cluster.
+1. Initialize go-filecoin and start the daemon. The `--devnet-nightly` flag connects you to our nightly-built  devnet.
     ```Shell
-    go-filecoin init --cluster-nightly --genesisfile=http://nightly.kittyhawk.wtf:8020/genesis.car
+    go-filecoin init --devnet-nightly --genesisfile=http://nightly.kittyhawk.wtf:8020/genesis.car
     go-filecoin daemon
     ```
     This should return "My peer ID is `<peerID>`", where `<peerID>` is a long [CID](https://github.com/filecoin-project/specs/blob/master/definitions.md#cid) string starting with "Qm".
@@ -105,7 +105,7 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
     ```Shell
     go-filecoin wallet addrs ls
     ```
-1. The output should be a long alphanumeric string. Go to the Nightly Cluster faucet at [http://nightly.kittyhawk.wtf:9797](http://nightly.kittyhawk.wtf:9797) and submit that wallet address. It should take around the time it takes to mine one block (~30s to a minute) for the FIL to land in your wallet.
+1. The output should be a long alphanumeric string. Go to the Nightly Devnet faucet at [http://nightly.kittyhawk.wtf:9797](http://nightly.kittyhawk.wtf:9797) and submit that wallet address. It should take around the time it takes to mine one block (~30s to a minute) for the FIL to land in your wallet.
 
 1. Or, tap the faucet from the command line:
     ```Shell
@@ -117,7 +117,7 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
     go-filecoin wallet balance ${WALLET_ADDR}
     ```
 
-## Connect to another Filecoin cluster or peer
+## Connect to another Filecoin devnet or peer
 
 Before joining the storage market, you'll need to connect to directly to another peer:
 
