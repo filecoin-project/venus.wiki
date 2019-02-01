@@ -31,7 +31,7 @@ If you have followed the instructions in [Running Filecoin](#Running_Filecoin), 
 
 ```sh
 # Create a miner
-# Requires the node be a part of a cluster that already has miners 
+# Requires the node be a part of a devnet that already has miners 
 # and no miner configured for this node yet.
 go-filecoin miner create 10 10 --price 0 --limit 300
 
