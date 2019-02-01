@@ -18,7 +18,7 @@ instructions for connecting your nodes to this network.
 
 ### Test (for Infra)
 
-Deployed via CI by tagging a commit with `redeploy_test_cluster`. **This network
+Deployed via CI by tagging a commit with `redeploy_test_devnet`. **This network
 is for people working on infra. You should probably avoid it unless that describes you.**
 
 - Faucet: http://test.kittyhawk.wtf:9797/
