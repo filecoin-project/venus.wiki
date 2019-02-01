@@ -132,15 +132,10 @@ go-filecoin client cat <CID> > movie.mp4 && open movie.mp4
 ```
 #### Version 2
 ```Shell
-# Look up the peerID of the miner with whom
-# you made a storage deal. You will need to
-# have the miner's address <minerAddress>.
-# Store this value as <minerPeerID>.
-go-filecoin wallet addrs lookup <minerAddress>
-
-# Retrieve your data, using the <minerPeerID>
-# from above and the <CID> of the data.
-go-filecoin retrieval-client retrieve-piece <minerPeerID> <CID>
+# Retrieve your data, using the address of the
+# miner you made a deal with <minerAddress> and
+# the <CID> of the data.
+go-filecoin retrieval-client retrieve-piece <minerAddress> <CID>
 ```
 
 Congratulations! You have now walked through several of the client commands available on Filecoin. Let us know if you have any questions by hitting us up on Matrix (#fil-chat) or the [community forum](https://discuss.filecoin.io/). You can also take a look at our [Troubleshooting & FAQs page](Troubleshooting-&-FAQ).
