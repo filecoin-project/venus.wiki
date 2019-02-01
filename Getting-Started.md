@@ -27,7 +27,7 @@ We have two installation methods available:
     ```Shell
     export PATH=$PATH:"$(pwd)"
     ```
-  - You will need to add the previous line to your shell init file (advanced) or run it from the `filecoin` directory in each terminal you open.
+  - You will need to add the previous line to your shell init file like `~/.bash_profile` (advanced) or run it from the `filecoin` directory in each terminal you open.
 
 ### Installing from source
 Follow the steps in [go-filecoin README](https://github.com/filecoin-project/go-filecoin/#installation).
