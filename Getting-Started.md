@@ -18,7 +18,7 @@ We have two installation methods available:
 ### Installing from binary
 
   - Go to the [filecoin project page on CircleCI](https://circleci.com/gh/filecoin-project/go-filecoin/tree/master). (You will get a 404 error until you authenticate with GitHub.)
-  - Click on the most recent successful build for your OS (`build_linux` or `build_macos`)
+  - Click on the green "Success" bar above the most recent successful build for your OS (`build_linux` or `build_macos`)
   - Click the 'Artifacts' tab.
   - Click `Container 0 > filecoin.tar.gz` to download the release.
   - Unzip the `filecoin.tar.gz`
