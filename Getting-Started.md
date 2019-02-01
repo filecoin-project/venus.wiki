@@ -122,13 +122,13 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
 Before joining the storage market, you'll need to connect to directly to another peer:
 
 ```Shell
-go-filecoin swarm peers                  # returns list of <peerID>s
-go-filecoin swarm connect <peerID>       # choose any peer from the list
+go-filecoin swarm peers                  # returns list of peer multiaddrs
+go-filecoin swarm connect <peer>         # choose any peer from the list
 ```
 
 If you like, test your connection to a given peer:
 ```Shell
-go-filecoin ping <peerID>
+go-filecoin ping <peer>
 # This will continuously ping the peer and display the time it takes for the signal to travel back (pong).
 ```
 
