@@ -13,7 +13,7 @@ This is a step-by-step guide for setting up Filecoin on your computer.
 
 We have two installation methods available:
 * install from binary (recommended for most)
-* install from source (requires golang installation)
+* install from source (requires golang installation, rust and other tools)
 
 ### Installing from binary
 
