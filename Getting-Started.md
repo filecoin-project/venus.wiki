@@ -53,9 +53,9 @@ go run ./build/*.go install
     ```Shell
     rm -rf ~/.filecoin
     ```
-1. Initialize go-filecoin and start the daemon. The `--cluster-nightly` flag connects you to our nightly-built  devnet.
+1. Initialize go-filecoin and start the daemon. The `--devnet-nightly` flag connects you to our nightly-built  devnet.
     ```Shell
-    go-filecoin init --cluster-nightly --genesisfile=http://nightly.kittyhawk.wtf:8020/genesis.car
+    go-filecoin init --devnet-nightly --genesisfile=http://nightly.kittyhawk.wtf:8020/genesis.car
     go-filecoin daemon
     ```
     This should return "My peer ID is `<peerID>`", where `<peerID>` is a long [CID](https://github.com/filecoin-project/specs/blob/master/definitions.md#cid) string starting with "Qm".
