@@ -42,7 +42,7 @@ After you `init` the Filecoin node and run the go-filecoin daemon, you can creat
 
 ## Explore mined blocks
 
-You can explore the Filecoin blockchain using the [Filecoin Block Explorer](http://test.kittyhawk.wtf:8000/), or via the command line.  For example, let's get the `blockID` of the very first block of the blockchain. This is known as the _head_.
+You can explore the Filecoin blockchain using the [Filecoin Block Explorer](http://nightly.kittyhawk.wtf:8000/), or via the command line.  For example, let's get the `blockID` of the very first block of the blockchain. This is known as the _head_.
 
 1. Show the chain head and copy the block ID:
     ```Shell    
