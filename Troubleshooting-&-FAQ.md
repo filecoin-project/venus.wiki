@@ -28,6 +28,10 @@ Make sure that the deps step ran successfully. If for example you are on a Mac a
 
     If you are still stuck, or you see an error message with `$GOPATH` or `$PATH`, it could be an issue with your Go workspace setup. This [tutorial](https://www.ardanlabs.com/blog/2016/05/installing-go-and-your-workspace.html) may help.
 
+* **Error: package 'go-filecoin' requires at least go version 1.11.1.**
+...however, your gx-go binary was compiled with go1.10.3. Please update gx-go (or recompile with your current go compiler)
+If you installed `ipfs` from homebrew, you may have the wrong version of `gx` and `gx-go` on your path. As with the previous point, check your `$PATH` and make sure all the go bin paths are there, and if not, add them, before your homebrew path.
+
 * **Rust error while running build or deps<br />**
 If you encounter a rust compiler error, i.e. ` cargo build --release --all --manifest-path proofs/rust-proofs/Cargo.toml' failed:` try updating rust to the latest version with `rustup update`.
 
