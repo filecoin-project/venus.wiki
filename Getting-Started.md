@@ -125,13 +125,6 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
     go-filecoin wallet balance ${WALLET_ADDR}
     ```
 
-## Connect to another Filecoin devnet or peer
-
-If you like, test your connection to a given peer:
-```Shell
-go-filecoin swarm peers
-go-filecoin ping <peer>
-# This will continuously ping the peer and display the time it takes for the signal to travel back (pong).
-```
-
-🎉 Congrats, you're now connected to Filecoin AND can begin mining or storing data on the Filecoin network! Next, choose your adventure: [Mining Filecoin](Mining-Filecoin) or [Storing Data](Storing-on-Filecoin).
+🎉 Congrats, you're now connected to Filecoin AND can begin mining or storing data on the Filecoin network! Next, choose your adventure: 
+- [Mining Filecoin](Mining-Filecoin), or
+- [Storing Data](Storing-on-Filecoin).
