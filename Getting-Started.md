@@ -73,11 +73,10 @@ _Need help? See [Troubleshooting & FAQ](Troubleshooting-&-FAQ) or [#fil-dev on M
 
 By default, nodes are referenced by long, alphanumeric node IDs. You can give your node a human-readable nickname.
 * Nicknames can only contain letter characters (no numbers, spaces, or other special characters).
-* Enclose your nickname in single quotes first and then in double quotes, e.g. `'"Name"'`
 
 1. Open a new Terminal window and set your node nickname (replace `Pizzanode` with the name of your choice): 
     ```
-    go-filecoin config heartbeat.nickname '"Pizzanode"'
+    go-filecoin config heartbeat.nickname "Pizzanode"
     ```
 1. To confirm that the nickname was set successfully, you can run:
     ```Shell
