@@ -25,7 +25,7 @@ We have two installation methods available:
   - Fire up your terminal (_Terminal.app_ on MacOS)
   - Add `go-filecoin` to your path by opening the `filecoin` folder inside your Terminal and running:
     ```Shell
-    export PATH=$PATH:"$(pwd)"
+    export PATH="$(pwd)":$PATH
     ```
   - You will need to add the previous line to your shell init file like `~/.bash_profile` (advanced) or run it from the `filecoin` directory in each terminal you open.
 
