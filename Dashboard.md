@@ -10,11 +10,9 @@ In order to see your node's activity, configure your node to [stream its activit
 
 User devnet:
 ```Shell
+# User devnet
 go-filecoin config heartbeat.beatTarget "/dns4/stats-infra.kittyhawk.wtf/tcp/8080/ipfs/QmUWmZnpZb6xFryNDeNU7KcJ1Af5oHy7fB9npU67sseEjR"
-```
-
-Nightly devnet:
-```Shell
+# Nightly devnet
 go-filecoin config heartbeat.beatTarget "/dns4/nightly.kittyhawk.wtf/tcp/9081/ipfs/QmVR3UFv588pSu8AxSw9C6DrMHiUFkWwdty8ajgPvtWaGU"
 ```
 
