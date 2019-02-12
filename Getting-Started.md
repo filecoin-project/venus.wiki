@@ -60,6 +60,15 @@ go run ./build/*.go install
     ```
     This should return "My peer ID is `<peerID>`", where `<peerID>` is a long [CID](https://github.com/filecoin-project/specs/blob/master/definitions.md#cid) string starting with "Qm".
 
+1. Check your connectivity
+    ```Shell
+    go-filecoin swarm peers                  # lists addresses of peers to which you're connected
+    ```
+    The last segment of a peer's address is it's `peerID`. Test your connection directly to a peer with
+    ```Shell
+    go-filecoin ping <peerID>                # Pings the peer and displays round-trip latency.
+    ```
+
 🎉 Woohoo! You are now running a Filecoin node and connected to the network. This is the anatomy of a basic node (plus a miner, which you'll create in the next step, [Mining Filecoin](Mining-Filecoin)):
 [[/images/getting-started-node-diagram.png|Diagram of a single node and its components]]
 
@@ -118,14 +127,9 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
 
 ## Connect to another Filecoin devnet or peer
 
-To join the storage market, you'll need to connect to directly to another peer. This should happen automatically.
-
-```Shell
-go-filecoin swarm peers                  # lists peers to which you're connected
-```
-
 If you like, test your connection to a given peer:
 ```Shell
+go-filecoin swarm peers
 go-filecoin ping <peer>
 # This will continuously ping the peer and display the time it takes for the signal to travel back (pong).
 ```
