@@ -90,7 +90,7 @@ We have a couple of awesome visualization tools to understand what's happening o
 
 To see your node on the Dashboard, you'll need to opt in to streaming your node's logs. Open a new Terminal window and run:
 ```Shell
-go-filecoin config heartbeat.beatTarget "/dns4/prod-devnet.filecoin-stats-infra.kyokan.io/tcp/8080/ipfs/QmUWmZnpZb6xFryNDeNU7KcJ1Af5oHy7fB9npU67sseEjR"
+go-filecoin config heartbeat.beatTarget "/dns4/stats-infra.kittyhawk.wtf/tcp/8080/ipfs/QmUWmZnpZb6xFryNDeNU7KcJ1Af5oHy7fB9npU67sseEjR"
 ```
 Now you can go to the [Filecoin Dashboard](http://stats.kittyhawk.wtf) and watch your node reach consensus with the rest of the network.
 
