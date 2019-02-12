@@ -4,7 +4,7 @@ The Filecoin dashboard provides a visual way to see nodes on the Filecoin networ
 
 View the dashboard:
 - [User devnet stats](https://stats.kittyhawk.wtf/)
-- [User devnet](http://nightly.kittyhawk.wtf:8010/)
+- [User devnet explorer](http://nightly.kittyhawk.wtf:8000/)
 - [Nightly devnet](http://nightly.kittyhawk.wtf:8010/)
 
 In order to see your node's activity, configure your node to [stream its activity](Getting-Started#start-streaming-activity-from-your-node):
