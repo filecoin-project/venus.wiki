@@ -119,11 +119,10 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
 
 ## Connect to another Filecoin devnet or peer
 
-Before joining the storage market, you'll need to connect to directly to another peer:
+To join the storage market, you'll need to connect to directly to another peer. This should happen automatically.
 
 ```Shell
-go-filecoin swarm peers                  # returns list of peer multiaddrs
-go-filecoin swarm connect <peer>         # choose any peer from the list
+go-filecoin swarm peers                  # lists peers to which you're connected
 ```
 
 If you like, test your connection to a given peer:
