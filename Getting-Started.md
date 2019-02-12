@@ -84,13 +84,13 @@ By default, nodes are referenced by long, alphanumeric node IDs. You can give yo
 * Nicknames can only contain letter characters (no numbers, spaces, or other special characters).
 
 1. Open a new Terminal window and set your node nickname (replace `Pizzanode` with the name of your choice): 
-    ```
+    ```Shell
     go-filecoin config heartbeat.nickname "Pizzanode"
-    ```
-1. To check your configured nickname:
+    ````
+1. The new name takes effect immediately, no need to restart. You can check the configured name with:
     ```Shell
     go-filecoin config heartbeat.nickname
-    ```
+    ````
 
 ## Start streaming activity from your node
 
@@ -100,7 +100,7 @@ To see your node on the Dashboard, you'll need to opt in to streaming your node'
 ```Shell
 go-filecoin config heartbeat.beatTarget "/dns4/stats-infra.kittyhawk.wtf/tcp/8080/ipfs/QmUWmZnpZb6xFryNDeNU7KcJ1Af5oHy7fB9npU67sseEjR"
 ```
-Now you can go to the [Filecoin Dashboard](http://stats.kittyhawk.wtf) and watch your node reach consensus with the rest of the network.
+Now you can go to the [Filecoin Dashboard](http://stats.kittyhawk.wtf) and watch your node reach consensus with the rest of the network. There's no need to restart your node for config changes to take effect.
 
 ## Get FIL from the Filecoin faucet
 
