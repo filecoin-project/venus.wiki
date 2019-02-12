@@ -53,9 +53,9 @@ go run ./build/*.go install
     ```Shell
     rm -rf ~/.filecoin
     ```
-1. Initialize go-filecoin and start the daemon. The `--devnet-nightly` flag connects you to our nightly-built  devnet.
+1. Initialize go-filecoin and start the daemon. The `--devnet-user` flag connects you to our main devnet.
     ```Shell
-    go-filecoin init --devnet-nightly --genesisfile=http://nightly.kittyhawk.wtf:8020/genesis.car
+    go-filecoin init --devnet-user --genesisfile=http://user.kittyhawk.wtf:8020/genesis.car
     env FIL_USE_SMALL_SECTORS=true go-filecoin daemon
     ```
     This should return "My peer ID is `<peerID>`", where `<peerID>` is a long [CID](https://github.com/filecoin-project/specs/blob/master/definitions.md#cid) string starting with "Qm".
@@ -90,9 +90,9 @@ We have a couple of awesome visualization tools to understand what's happening o
 
 To see your node on the Dashboard, you'll need to opt in to streaming your node's logs. Open a new Terminal window and run:
 ```Shell
-go-filecoin config heartbeat.beatTarget "/dns4/nightly.kittyhawk.wtf/tcp/9081/ipfs/QmVR3UFv588pSu8AxSw9C6DrMHiUFkWwdty8ajgPvtWaGU"
+go-filecoin config heartbeat.beatTarget "/dns4/prod-devnet.filecoin-stats-infra.kyokan.io/tcp/8080/ipfs/QmUWmZnpZb6xFryNDeNU7KcJ1Af5oHy7fB9npU67sseEjR"
 ```
-Now you can go to the [Filecoin Dashboard](http://nightly.kittyhawk.wtf:8010/) and watch your node reach consensus with the rest of the network.
+Now you can go to the [Filecoin Dashboard](http://stats.kittyhawk.wtf) and watch your node reach consensus with the rest of the network.
 
 ## Get FIL from the Filecoin faucet
 
@@ -105,12 +105,12 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
     ```Shell
     go-filecoin wallet addrs ls
     ```
-1. The output should be a long alphanumeric string. Go to the Nightly Devnet faucet at [http://nightly.kittyhawk.wtf:9797](http://nightly.kittyhawk.wtf:9797) and submit that wallet address. It should take around the time it takes to mine one block (~30s to a minute) for the FIL to land in your wallet.
+1. The output should be a long alphanumeric string. Go to the User Devnet faucet at [http://user.kittyhawk.wtf:9797](http://user.kittyhawk.wtf:9797) and submit that wallet address. It should take around the time it takes to mine one block (~30s to a minute) for the FIL to land in your wallet.
 
 1. Or, tap the faucet from the command line:
     ```Shell
     export WALLET_ADDR=`go-filecoin wallet addrs ls`    # fetch your wallet address into a handy variable
-    curl -X POST -F "target=${WALLET_ADDR}" "http://nightly.kittyhawk.wtf:9797/tap"
+    curl -X POST -F "target=${WALLET_ADDR}" "http://user.kittyhawk.wtf:9797/tap"
     ```
 1. To verify that the FIL has landed in your wallet, check your wallet balance:
     ```Shell
