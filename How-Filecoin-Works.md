@@ -4,7 +4,7 @@ Filecoin is a decentralized storage network that turns the world’s unused stor
 #### What's the connection between Filecoin and IPFS?
 Filecoin and [IPFS](https://github.com/ipfs/ipfs) are complementary protocols, both created by Protocol Labs. IPFS allows peers to store, request, and transfer verifiable data with each other. IPFS is open-source and free to download and use, and is already in use by numerous groups. With IPFS, individual nodes store data that they consider important; there’s no simple way to incentivize others to join the network or store specific data.
 
-Filecoin is designed to solve this key problem by providing a system of persistent data storage. Under Filecoin’s incentive structure, clients pay to store data at specific levels of redundancy and availability, and miners earn payments and rewards by continuously storing data and cryptographically proving it.
+Filecoin is designed to solve this key problem by providing a system of persistent data storage. Under Filecoin’s incentive structure, clients pay to store data at specific levels of redundancy and availability, and miners earn payments and rewards by continuously storing data and cryptographically proving that they are doing so.
 
 #### In short: IPFS addresses and moves content; Filecoin is the missing incentive layer.
 
