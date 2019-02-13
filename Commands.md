@@ -27,7 +27,6 @@ go-filecoin show block <blockID> | jq
 
 #
 ### Mining
-If you have followed the instructions in [Running Filecoin](#Running_Filecoin), a miner will already exist from the genesis file that you used, so these instructions will not work.
 
 ```sh
 # Create a miner
