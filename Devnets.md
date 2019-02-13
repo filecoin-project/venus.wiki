@@ -6,6 +6,7 @@ Both are subject to _**frequent downtimes**_ for a variety of reasons, including
 
 At the moment, **this is the network to use by default, for testing and experimenting**. Nodes are deployed from master manually.
 
+- NetworkStats: https://stats.kittyhawk.wtf
 - Faucet: http://user.kittyhawk.wtf:9797/
 - Dashboard: http://user.kittyhawk.wtf:8010/
 - Genesis File: http://user.kittyhawk.wtf:8020/genesis.car
