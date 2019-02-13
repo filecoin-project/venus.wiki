@@ -2,8 +2,10 @@
 
 The Filecoin dashboard provides a visual way to see nodes on the Filecoin network coming to consensus. You can see peers on the network, the time since the last block was mined, and the heaviest tipsets (the blocks at the head of the Filecoin blockchain) for each peer. 
 
-View the network:
+View stats about the whole network:
 - [User devnet stats](https://stats.kittyhawk.wtf/)
+
+View stats about specific nodes:
 - [User devnet explorer](http://user.kittyhawk.wtf:8000/)
 - [User devnet dashboard](http://user.kittyhawk.wtf:8010/)
 - [Nightly devnet](http://nightly.kittyhawk.wtf:8010/)
