@@ -95,17 +95,6 @@ A few notes on the current implementation as of Dec 2018:
 - Currently, miners accept all deals that are proposed to them. You don't have to take any action to accept a deal.
 - Deal payments and payment channels are not yet implemented. Thus, miners are not paid and wallet balances will not change when deals are completed.
 
-#### Connecting with storage clients
-Currently, storage nodes will need to connect to your mining node explicitly before making deals. This is being fixed in #1209. In the meantime, you will need to provide the storage client (by chat or whatever else is most convenient for you) your node's multiaddress, also known as `multiaddr`. Run the following command:
-
-```Shell
-go-filecoin id
-```
-
-The output of the command includes one or more `multiaddr`. The relevant `multiaddr` is the one that includes your external IP address, _not_ 127.0.0.1. For example, your multi-address could look like: `/ip4/10.4.152.237/tcp/6000/ipfs/QmQsWvXXdXY8UtX4zyL6hKyoCeG5n5v97FoQ8NBWozNW7b`.
-
-Once you send the storage client your `multiaddr`, they can connect directly and propose a storage deal.
-
 ## Stop mining
 
 If at any point you want to stop mining, you can always stop:
