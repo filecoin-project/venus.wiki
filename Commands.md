@@ -2,8 +2,6 @@ Run `go-filecoin --help` for a complete list of commands.
 
 This is a quick reference for some common operations.
 
-Note that all CLI inputs specifying a price are interpreted in units of FIL. 
-
 ### Setup and Config
 ```sh
 rm -fr ~/.filecoin      # <== optional, in case you have a pre-existing install
