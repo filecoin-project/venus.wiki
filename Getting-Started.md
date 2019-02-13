@@ -11,6 +11,7 @@ This is a step-by-step guide for installing and running a Filecoin node on your 
 
 ## Install Filecoin (and its dependencies)
 
+<!--
 We have two installation methods available:
 * install from binary (recommended for most)
 * install from source (requires golang installation, rust and other tools)
@@ -28,6 +29,9 @@ We have two installation methods available:
     export PATH="$(pwd)":$PATH
     ```
   - You will need to add the previous line to your shell init file like `~/.bash_profile` (advanced) or run it from the `filecoin` directory in each terminal you open.
+-->
+### Installing from binary
+Coming soon.
 
 ### Installing from source
 Follow the steps in [go-filecoin README](https://github.com/filecoin-project/go-filecoin/#installation).
