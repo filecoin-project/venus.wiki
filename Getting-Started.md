@@ -120,7 +120,7 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
         export WALLET_ADDR=`go-filecoin wallet addrs ls`    # fetch your wallet address into a handy variable
         MESSAGE_CID=curl -X POST -F "target=${WALLET_ADDR}" "http://user.kittyhawk.wtf:9797/tap"
         ```
-1. The faucet will provide you with a Message CID (e.g. `zDPWYqFD6LJXaWsKBjmntFSUKq4qPu8B6bmtSTEvy3PmpLgtY2cc`). The message should be processed very quickly, but if you want to be sure, you can run the following command to wait until it's processed:
+1. The faucet will provide you with a Message CID. The message should be processed very quickly, but if you want to be sure, you can run the following command to wait until it's processed:
 
     ```Shell
     go-filecoin message wait ${MESSAGE_CID}
