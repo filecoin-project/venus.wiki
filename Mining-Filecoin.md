@@ -32,7 +32,7 @@ After you `init` the Filecoin node and run the go-filecoin daemon, you can creat
     ```
 1. Create a miner that pledges 10 GB of storage and 100 FIL as collateral. When successful, it returns the miner address of the newly created miner: 
     ```shell
-    go-filecoin miner create 10 100 --from=${MINER_OWNER_ADDR} --price=1 --limit=300    # this may take a minute
+    go-filecoin miner create 10 100 --from=${MINER_OWNER_ADDR} --price=0 --limit=1000    # this may take a minute
     ```
 1. After running `miner create`, there will be a lag of about 30 seconds as the block gets mined. Wait for the command to finish, then run:
     ```shell
@@ -80,7 +80,7 @@ Let's submit an ask order!
 
 1. Add an ask at a price of 2.5 FIL/MB/month, valid for 5 blocks, with a (somewhat arbitrary) message gas price of 100 FIL/unit and limit of 300 gas units:
     ```shell
-    go-filecoin miner set-price --from=$MINER_OWNER_ADDR --miner=$MINER_ADDR --price=1 --limit=300 2.5 5 # output: CID of the ask
+    go-filecoin miner set-price --from=$MINER_OWNER_ADDR --miner=$MINER_ADDR --price=0 --limit=1000 2.5 5 # output: CID of the ask
     ```
 1. Once you have placed the order, wait for the block containing your ask to be mined (around 30 seconds), and then check `client list-asks` to confirm that your ask has been added (look for your $MINER_ADDR):
     ```Shell
