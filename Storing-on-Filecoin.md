@@ -93,13 +93,18 @@ Your data is automatically transferred to a staging area via the underlying [bit
 
 ## Retrieve your data
 
-You have now successfully stored your data! Now, let's try retrieving it back. We currently have two versions of retrieval that are implemented:
+You have now successfully stored your data! Now, let's try retrieving it back.
 
+<!-- We currently have two versions of retrieval that are implemented: -->
+
+<!-- 
 * Version 1 uses `go-filecoin client cat` to retrieve your data from the blockstore and is almost instantaneous. 
 * Version 2 is more representative of how Filecoin will work in the longer term. In its fullest implementation, data on Filecoin will have to be retrieved from sealed storage sectors. This is at least one mechanism by which we can ensure that the miner was correctly storing the data you sent. However, before data can be retrieved from a sealed sector, the sector needs to be unsealed. We have currently sped up the sealing and unsealing process so it will take around 5-10 minutes for you to retrieve a piece of data after you proposed a storage deal. Note that when Filecoin is working "for real," this number may be longer or shorter.
 
 We show how to use both versions of retrieval here. Remember that you must keep track of the `<CID>` for each file you store on Filecoin.
+-->
 
+<!--
 #### Version 1
 ```Shell
 # Retrieve a text file
@@ -112,6 +117,8 @@ go-filecoin client cat <CID> > image.png && open image.png
 go-filecoin client cat <CID> > movie.mp4 && open movie.mp4
 ```
 #### Version 2
+-->
+
 ```Shell
 # Retrieve your data, using the address of the
 # miner you made a deal with <minerAddress> and
