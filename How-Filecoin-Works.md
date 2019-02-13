@@ -22,7 +22,7 @@ The Filecoin decentralized storage network has 4 major roles:
 1. **Storage clients:** users that want to store data
 1. **Retrieval clients:** users that want to get data
 
-Any node can perform all 4 of these at once, but can also choose to perform just _some_ of these roles. See [Getting Started](Getting Started) for tutorials on installing and running a node.
+Any node can perform all 4 of these at once, but can also choose to perform just _some_ of these roles. See [Getting Started](Getting-Started) for tutorials on installing and running a node.
 
 #### Filecoin as a blockchain
 
