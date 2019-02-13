@@ -121,11 +121,16 @@ go-filecoin client cat <CID> > movie.mp4 && open movie.mp4
 #### Version 2
 -->
 
+Before retrieving, you must wait for the sector in which your data is to be stored is sealed (cryptographically proving storage). A deal starts out in state `accepted`, then changes to `posted` when a proof has been published. Check your deal state with:
+```Shell
+go-filecoin client query-storage-deal <dealID>
+```
+
+After your deal is `posted`, you can retrieve your data:
 ```Shell
 # Retrieve your data, using the address of the
-# miner you made a deal with <minerAddress> and
-# the <CID> of the data.
-go-filecoin retrieval-client retrieve-piece <minerAddress> <CID>
+# miner you made a deal with and the <CID> of the data.
+go-filecoin retrieval-client retrieve-piece <minerAddress> <CID> # can take a minute
 ```
 
 Congratulations! You have now walked through several of the client commands available on Filecoin. Let us know if you have any questions by hitting us up on Matrix (#fil-chat) or the [community forum](https://discuss.filecoin.io/). You can also take a look at our [Troubleshooting & FAQs page](Troubleshooting-&-FAQ).
