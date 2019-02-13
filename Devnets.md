@@ -41,6 +41,7 @@ is for people working on infra. You should probably avoid it unless that describ
 - Block explorer: http://test.kittyhawk.wtf:8000/
 - Prometheus Endpoint: http://test.kittyhawk.wtf:9082/metrics
 - Connected Nodes PeerID's: http://test.kittyhawk.wtf:9082/nodes
+- Sector size: not stable
 
 ## Configuration
 Both the Test and Nightly networks run with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 1016 bytes of a sector. Because of this, users connecting to the these networks must:
