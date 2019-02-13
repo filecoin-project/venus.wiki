@@ -48,7 +48,7 @@ If you encounter an error while running install, i.e. `/System/Library/Framework
 
 ### Daemon won't start
 
-* If you see `Error: failed to load config file: failed to read config file at "~/.filecoin2/config.toml": invalid checksum` when trying to start a daemon, check that the defaultAddress and miner.address are correct in config.toml.
+* If you see `Error: failed to load config file: failed to read config file at "~/.filecoin/config.json": invalid checksum` when trying to start a daemon, check that the defaultAddress and miner.address are correct in config.json.
 
 ### Network
 * **How do I connect to the network?<br />**
