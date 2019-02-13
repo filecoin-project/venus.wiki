@@ -44,14 +44,16 @@ After you `init` the Filecoin node and run the go-filecoin daemon, you can creat
 
 You can explore the Filecoin blockchain using the [Filecoin Block Explorer](http://nightly.kittyhawk.wtf:8000/), or via the command line.  For example, let's get the `blockID` of the very first block of the blockchain. This is known as the _head_.
 
-1. Show the chain head and copy the block ID:
+1. Show the chain head and copy the a block ID (there may be more than one):
     ```Shell    
     go-filecoin chain head # returns JSON including the <blockID> of the chain head
     ```
-1. Then, get the contents of that block (or any block) with `show block`. This returns JSON output, which  is more easily viewed with jq: 
+1. Then, view the contents of that block with `show block`: 
     ```Shell    
-    go-filecoin show block <blockID> | jq
+    go-filecoin show block <blockID>
     ```
+
+Many commands also support a `--enc=json` option for machine-readable output.
 
 ## Create an ask
 
