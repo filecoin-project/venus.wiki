@@ -77,7 +77,7 @@ Let's submit an ask order!
     export MINER_OWNER_ADDR=`go-filecoin miner owner $MINER_ADDR`
     ```
    
-1. Add an ask at a price of 2.5 FIL/MB/month, valid for 5 blocks, with a (somewhat arbitrary) message gas price of 100 FIL/unit and limit of 300 gas units:
+1. Add an ask at a price of 2.5 FIL/MB/month, valid for 5 blocks, with a message gas price of 0 FIL/unit and limit of 1000 gas units:
     ```shell
     go-filecoin miner set-price --from=$MINER_OWNER_ADDR --miner=$MINER_ADDR --price=0 --limit=1000 2.5 5 # output: CID of the ask
     ```
