@@ -66,7 +66,7 @@ go run ./build/*.go install
 
     Note: if you're a developer and wish to connect to the _nightly_ devnet rather than _user_ devnet, you must configure your node to use small sectors.
     ```Shell
-    env FIL_USE_SMALL_SECTORS=1 go-filecoin daemon
+    env FIL_USE_SMALL_SECTORS=true go-filecoin daemon
     ````
 
 1. Check your connectivity
