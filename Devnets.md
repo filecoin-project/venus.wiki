@@ -12,7 +12,7 @@ At the moment, **this is the network to use by default, for testing and experime
 - Block explorer: http://user.kittyhawk.wtf:8000/
 - Prometheus Endpoint: http://user.kittyhawk.wtf:9082/metrics
 - Connected Nodes PeerID's: http://user.kittyhawk.wtf:9082/nodes
-- Sector size: *256MiB*
+- Sector size: **256MiB**
 
 The [Getting Started](Getting-Started) page contains
 instructions for connecting your nodes to this network.
@@ -28,7 +28,7 @@ is for people contributing to `go-filecoin`. You should probably avoid it unless
 - Block explorer: http://nightly.kittyhawk.wtf:8000/
 - Prometheus Endpoint: http://nightly.kittyhawk.wtf:9082/metrics
 - Connected Nodes PeerID's: http://nightly.kittyhawk.wtf:9082/nodes
-- Sector size: *1KiB*
+- Sector size: **1KiB**
 
 ### Test (for Infra)
 
@@ -41,7 +41,7 @@ is for people working on infra. You should probably avoid it unless that describ
 - Block explorer: http://test.kittyhawk.wtf:8000/
 - Prometheus Endpoint: http://test.kittyhawk.wtf:9082/metrics
 - Connected Nodes PeerID's: http://test.kittyhawk.wtf:9082/nodes
-- Sector size: not stable
+- Sector size: **not stable**
 
 ## Configuration
 Both the Test and Nightly networks run with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 1016 bytes of a sector. Because of this, users connecting to the these networks must:
