@@ -12,7 +12,7 @@ At the moment, **this is the network to use by default, for testing and experime
 - Block explorer: http://user.kittyhawk.wtf:8000/
 - Prometheus Endpoint: http://user.kittyhawk.wtf:9082/metrics
 - Connected Nodes PeerID's: http://user.kittyhawk.wtf:9082/nodes
-- Sector size: 256MiB
+- Sector size: *256MiB*
 
 The [Getting Started](Getting-Started) page contains
 instructions for connecting your nodes to this network.
@@ -28,7 +28,7 @@ is for people contributing to `go-filecoin`. You should probably avoid it unless
 - Block explorer: http://nightly.kittyhawk.wtf:8000/
 - Prometheus Endpoint: http://nightly.kittyhawk.wtf:9082/metrics
 - Connected Nodes PeerID's: http://nightly.kittyhawk.wtf:9082/nodes
-- Sector size: 1KiB
+- Sector size: *1KiB*
 
 ### Test (for Infra)
 
