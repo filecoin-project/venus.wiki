@@ -26,9 +26,6 @@ We put together a folder of [sample data](https://github.com/filecoin-project/sa
 Before storing data on the Filecoin network, you'll first need to import the data into your local Filecoin instance:
 
 ```Shell
-# Switch to your go-filecoin directory
-cd $GOPATH/src/github.com/filecoin-project/go-filecoin
-
 # Start by creating a simple .txt file
 echo "Hi my name is $USER"> hello.txt
 
