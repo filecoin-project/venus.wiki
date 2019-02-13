@@ -60,7 +60,7 @@ Many commands also support a `--enc=json` option for machine-readable output.
 In the Filecoin storage market, miners submit *ask orders* that provide some detail on their available storage space. Clients propose *deals* to miners for the files they want to store. Creating an _ask_ requires the following values:
 1. your miner address (created earlier in this tutorial via [Start Mining](#start-mining))
 1. your miner owner address (created automatically when you started the daemon)
-1. the price at which you are willing to sell that much storage (in FIL/MB/block)
+1. the price at which you are willing to sell that much storage (in FIL/byte/block)
 1. the number of blocks for which this asking price is valid
 1. the price to pay for each gas unit consumed mining this message (in FIL)
 1. the maximum number of gas units to be consumed by this message
