@@ -55,6 +55,6 @@ Each network is set up to mine a new block about every 30 seconds. If the "Last 
 on the far right remains blank, or the number increments far beyond the 30 second mining time,
 this indicates that the network is no longer mining, or is not mining at the desired rate.
 
-Another indication that a network is not in a healthy state will is the background
+Another indication that a network is not in a healthy state is the background
 color of the tipset value. If all colors are the same, the nodes are in consensus. Two or more
 colors that persist may indicate that the nodes have fallen out of consensus.
