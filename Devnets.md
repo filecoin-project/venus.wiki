@@ -1,11 +1,12 @@
-There are currently 2 Filecoin developer networks (aka devnets) available for development and testing.
+There are currently 3 Filecoin developer networks (aka devnets) available for development and testing.
 
-Both are subject to _**frequent downtimes**_ for a variety of reasons, including bugs, breaking changes, or the polar vortex ⛄. There is no [SLA](https://en.wikipedia.org/wiki/Service-level_agreement); until we have a status page, please ping in [#fil-chat](https://github.com/filecoin-project/community#chat) if you would like to confirm status. Later in Q1 2019, we plan to add an additional developer network with improved stability.
+Both are subject to _**frequent downtimes**_ for a variety of reasons, including bugs, breaking changes, or the polar vortex ⛄. There is no [SLA](https://en.wikipedia.org/wiki/Service-level_agreement); until we have a status page, please ping in [#fil-chat](https://github.com/filecoin-project/community#chat) if you would like to confirm status.
 
-### Nightly
+### User
 
-At the moment, **this is the network to use for development and testing**. Nodes are deployed from master by CI every day at 0600 UTC. 
+At the moment, **this is the network to use for development and testing**. Nodes are deployed from master manually.
 
+TODO: Update these URLs
 - Faucet: http://nightly.kittyhawk.wtf:9797/
 - Dashboard: http://nightly.kittyhawk.wtf:8010/
 - Genesis File: http://nightly.kittyhawk.wtf:8020/genesis.car
@@ -15,6 +16,18 @@ At the moment, **this is the network to use for development and testing**. Nodes
 
 The [Getting Started](Getting-Started) page contains
 instructions for connecting your nodes to this network.
+
+### Nightly
+
+Deployed from master by CI every day at 0600 UTC. **This network
+is for people contributing to `go-filecoin`. You should probably avoid it unless that describes you.**
+
+- Faucet: http://nightly.kittyhawk.wtf:9797/
+- Dashboard: http://nightly.kittyhawk.wtf:8010/
+- Genesis File: http://nightly.kittyhawk.wtf:8020/genesis.car
+- Block explorer: http://nightly.kittyhawk.wtf:8000/
+- Prometheus Endpoint: http://nightly.kittyhawk.wtf:9082/metrics
+- Connected Nodes PeerID's: http://nightly.kittyhawk.wtf:9082/nodes
 
 ### Test (for Infra)
 
@@ -34,6 +47,7 @@ Both the Test and Nightly networks run with `FIL_USE_SMALL_SECTORS=true`, this m
 - Set `FIL_USE_SMALL_SECTORS=true` before starting the daemon, else risk experiencing undefined behavior.
 - Only store files that are <= 127 bytes.
 
+## Network Health
 To get an idea of the state of each network, you can visit the network dashboard (port 8010).
 Once the page is loaded, wait about 5 to 10 seconds for heartbeats to arrive. A healthy
 network should show at least 5 nodes with the nickname "boot".
