@@ -82,7 +82,7 @@ Let's submit an ask order!
     ```shell
     go-filecoin miner add-ask --from=$MINER_OWNER_ADDR $MINER_ADDR 2.5 5 --price=0 --limit=300 # output: CID of the ask
     ```
-1. Once you have placed the _ask order_, you can wait for the block containing your ask to be mined (which should take around 30 seconds), and then check `client list-asks` to confirm that your ask has been added. This outputs nicely formatted JSON objects with 'price', 'size', 'owner', and 'id' (the index of the ask in the orderbook) fields:
+1. Once you have placed the _ask order_, you can wait for the block containing your ask to be mined (which should take around 30 seconds), and then check `client list-asks` to confirm that your ask has been added (look for your $MINER_ADDR):
     ```Shell
     go-filecoin client list-asks --enc=json | jq 
     ```
