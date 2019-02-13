@@ -98,13 +98,13 @@ By default, nodes are referenced by long, alphanumeric node IDs. You can give yo
 
 ## Start streaming activity from your node
 
-We have a couple of awesome visualization tools to understand what's happening on the Filecoin network: the [Filecoin dashboard](Dashboard) and [block explorer](Block-Explorer). 
+We have a few awesome visualization tools to understand what's happening on the Filecoin network: the [Network Stats](https://stats.kittyhawk.wtf/), [Dashboard](http://user.kittyhawk.wtf:8010/) and [block explorer](Block-Explorer). 
 
-To see your node on the Dashboard, you'll need to opt in to streaming your node's logs. Open a new Terminal window and run:
+To see your node on the network stats or dashboard, you'll need to opt in to streaming your node's logs. Open a new Terminal window and run:
 ```Shell
 go-filecoin config heartbeat.beatTarget "/dns4/stats-infra.kittyhawk.wtf/tcp/8080/ipfs/QmUWmZnpZb6xFryNDeNU7KcJ1Af5oHy7fB9npU67sseEjR"
 ```
-Now you can go to the [Filecoin Dashboard](http://stats.kittyhawk.wtf) and watch your node reach consensus with the rest of the network. There's no need to restart your node for config changes to take effect.
+Now you can go to the [Filecoin Dashboard](http://user.kittyhawk.wtf:8010/) and watch your node reach consensus with the rest of the network. There's no need to restart your node for config changes to take effect.
 
 ## Get FIL from the Filecoin faucet
 
