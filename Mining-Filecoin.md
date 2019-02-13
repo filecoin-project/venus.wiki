@@ -102,9 +102,9 @@ Currently, storage nodes will need to connect to your mining node explicitly bef
 go-filecoin id
 ```
 
-The output of the command is one or more `multiaddr`. The relevant `multiaddr` is the one that includes your external IP address, _not_ 127.0.0.1. For example, your multi-address could look like: `/ip4/10.4.152.237/tcp/6000/ipfs/QmQsWvXXdXY8UtX4zyL6hKyoCeG5n5v97FoQ8NBWozNW7b`.
+The output of the command includes one or more `multiaddr`. The relevant `multiaddr` is the one that includes your external IP address, _not_ 127.0.0.1. For example, your multi-address could look like: `/ip4/10.4.152.237/tcp/6000/ipfs/QmQsWvXXdXY8UtX4zyL6hKyoCeG5n5v97FoQ8NBWozNW7b`.
 
-Once you send the storage client your `multiaddr`, they can [connect to it](Getting-Started#connect-to-another-filecoin-devnet-or-peer) and propose a storage deal.
+Once you send the storage client your `multiaddr`, they can connect directly and propose a storage deal.
 
 ## Stop mining
 
