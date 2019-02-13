@@ -91,8 +91,8 @@ Let's submit an ask order!
 Clients propose storage deals to miners who have enough storage and at a price that is lower than their willingness to pay.
 
 A few notes on the current implementation as of Dec 2018:
-- Currently, miners accept all deals that are proposed to them. You don't have to take any action to accept a deal.
-- Deal payments and payment channels are not yet implemented. Thus, miners are not paid and wallet balances will not change when deals are completed.
+- Currently, miners accept all deals that are proposed to them by clients with sufficient funds. Payment validation is done automatically so you don't have to take any action to accept a deal.
+- Deal payments and payment channels are implemented. Thus, miners are periodically credited funds in a payment channel throughout the lifetime of the deal.
 
 ## Stop mining
 
