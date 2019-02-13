@@ -62,8 +62,8 @@ In the Filecoin storage market, miners submit *ask orders* that provide some det
 1. your miner owner address (created automatically when you started the daemon)
 1. the price at which you are willing to sell that much storage (in FIL/MB/month)
 1. the number of blocks for which this asking price is valid
-1. price option: the price to pay for each gas unit consumed mining this message (in FIL)
-1. gas limit: max number of gas units to be consumed by this message
+1. the price to pay for each gas unit consumed mining this message (in FIL)
+1. the maximum number of gas units to be consumed by this message
 
 Let's submit an ask order!
 
@@ -78,11 +78,11 @@ Let's submit an ask order!
     ```
    _Both of these values can also be found in the `fixtures/gen.json` config file._
 
-1. Add an ask. In this example, let's say we want to ask for a price of 2.5 FIL, and let the ask be valid for 5 blocks, with gas price and limit set to a hypothetical value of zero:
+1. Add an ask at a price of 2.5 FIL/MB/month, valid for 5 blocks, with a (somewhat arbitrary) message gas price of 100 FIL/unit and limit of 300 gas units:
     ```shell
-    go-filecoin miner add-ask --from=$MINER_OWNER_ADDR $MINER_ADDR 2.5 5 --price=0 --limit=300 # output: CID of the ask
+    go-filecoin miner set-price --from=$MINER_OWNER_ADDR --miner=$MINER_ADDR --price=100 --limit=300 2.5 5 # output: CID of the ask
     ```
-1. Once you have placed the _ask order_, you can wait for the block containing your ask to be mined (which should take around 30 seconds), and then check `client list-asks` to confirm that your ask has been added (look for your $MINER_ADDR):
+1. Once you have placed the order, wait for the block containing your ask to be mined (around 30 seconds), and then check `client list-asks` to confirm that your ask has been added (look for your $MINER_ADDR):
     ```Shell
     go-filecoin client list-asks --enc=json | jq 
     ```
