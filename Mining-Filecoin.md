@@ -76,8 +76,7 @@ Let's submit an ask order!
     ```shell
     export MINER_OWNER_ADDR=`go-filecoin miner owner $MINER_ADDR`
     ```
-   _Both of these values can also be found in the `fixtures/gen.json` config file._
-
+   
 1. Add an ask at a price of 2.5 FIL/MB/month, valid for 5 blocks, with a (somewhat arbitrary) message gas price of 100 FIL/unit and limit of 300 gas units:
     ```shell
     go-filecoin miner set-price --from=$MINER_OWNER_ADDR --miner=$MINER_ADDR --price=0 --limit=1000 2.5 5 # output: CID of the ask
