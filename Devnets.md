@@ -4,7 +4,7 @@ Both are subject to _**frequent downtimes**_ for a variety of reasons, including
 
 ### User
 
-At the moment, **this is the network to use for development and testing**. Nodes are deployed from master manually.
+At the moment, **this is the network to use by default, for testing and experimenting**. Nodes are deployed from master manually.
 
 TODO: Update these URLs
 - Faucet: http://nightly.kittyhawk.wtf:9797/
