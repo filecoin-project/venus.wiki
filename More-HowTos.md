@@ -57,37 +57,27 @@ go-filecoin init --genesisfile $GO_FILECOIN_PATH/fixtures/genesis.car --repodir=
 
 Edit config.tml file and change the api address and the swarm address:
 ```
-[api]
-  address = "/ip4/127.0.0.1/tcp/3453"
-  ##########################    ^^^^ change this to a different port/value
-  accessControlAllowOrigin = ["http://localhost:8080", "https://localhost:8080", "http://127.0.0.1:8080", "https://127.0.0.1:8080"]
-  accessControlAllowCredentials = false
-  accessControlAllowMethods = ["GET", "POST", "PUT"]
+       "api": {                                                                                                                                                            
+                "address": "/ip4/127.0.0.1/tcp/3453",                                                                                                                       
+                "accessControlAllowOrigin": [ ^^^^ change this to a different port/value                                                                                                                              
+                        "http://localhost:8080",                                                                                                                            
+                        "https://localhost:8080",                                                                                                                           
+                        "http://127.0.0.1:8080",                                                                                                                            
+                        "https://127.0.0.1:8080"                                                                                                                            
+                ],                                                                                                                                                          
+                "accessControlAllowCredentials": false,                                                                                                                     
+                "accessControlAllowMethods": [                                                                                                                              
+                        "GET",                                                                                                                                              
+                        "POST",                                                                                                                                             
+                        "PUT"                                                                                                                                               
+                ]                                                                                                                                                           
+        },
+...                                                                                 
 
-[bootstrap]
-  addresses = []
-  minPeerThreshold = 0
-  period = "1m"
-
-[datastore]
-  type = "badgerds"
-  path = "badger"
-
-[swarm]
-  address = "/ip4/0.0.0.0/tcp/6000"
-  ##########################  ^^^^ change this to a different port/value
-[mining]
-  minerAddress = ""
-  performRealProofs = false
-  autoSealIntervalSeconds = 120
-
-[wallet]
-  defaultAddress = "fcqu5t99u89aa27qdudwg5ma39gjf0q7ywnjzlg8x"
-
-[stats]
-  heartbeatPeriod = "3s"
-  nickname = ""
-
+        "swarm": {                                                                                                                                                          
+                "address": "/ip4/0.0.0.0/tcp/6000"                                                                                                                          
+        },                                   ^^^^ change this to a different port/value                                                   
+...
 ```
 
 Once you're done updating the config from the default values, launch the daemon (running inthe background is optional; otherwise open a new terminal):
