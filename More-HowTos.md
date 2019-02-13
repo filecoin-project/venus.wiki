@@ -55,7 +55,7 @@ export FCRD=$HOME/.filecoin2
 go-filecoin init --genesisfile $GO_FILECOIN_PATH/fixtures/genesis.car --repodir=$FCRD
 ```
 
-Edit config.tml file and change the api address and the swarm address:
+Edit config.json file and change the api address and the swarm address:
 ```
        "api": {                                                                                                                                                            
                 "address": "/ip4/127.0.0.1/tcp/3453",                                                                                                                       
@@ -80,7 +80,7 @@ Edit config.tml file and change the api address and the swarm address:
 ...
 ```
 
-Once you're done updating the config from the default values, launch the daemon (running inthe background is optional; otherwise open a new terminal):
+Once you're done updating the config from the default values, launch the daemon (running in the background is optional; otherwise open a new terminal):
 
 ```
 go-filecoin daemon --repodir=$FCRD &
