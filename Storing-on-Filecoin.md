@@ -89,6 +89,8 @@ and return `Status: accepted`. Currently, deals will fail if the data exceeds wh
 
 ## Send data and pay miner
 
+As part of negotiating the deal, your `propose-storage-deal` command will automatically move the funds necessary to cover the cost of the deal into a payment channel with the storage miner.  This payment channel will periodically release payments to the storage miner across the lifetime of the deal.
+
 Your data is automatically transferred to a staging area via the underlying [bitswap](https://github.com/ipfs/specs/tree/master/bitswap) mechanism (implementation from IPFS) of Filecoin. Miners will now be required to store your files on their machines and begin the sealing/proving process. Under the hood, filecoin miners automatically fire off a sealing process at some configured interval (default 120 seconds) to take all data in the miner's staging area and seal it into the miner's pledged storage sectors.  Your deal status will move to "staged" at this point.  After sealing is complete and the miner posts its commitment to the chain your deal status will move to "posted".
 
 ## Retrieve your data
