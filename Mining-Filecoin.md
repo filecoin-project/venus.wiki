@@ -30,10 +30,12 @@ After you `init` the Filecoin node and run the go-filecoin daemon, you can creat
     ```shell
     export MINER_OWNER_ADDR=`go-filecoin wallet addrs ls`
     ```
-1. Create a miner that pledges 10 GB of storage and 100 FIL as collateral. When successful, it returns the miner address of the newly created miner: 
+1. Create a miner that pledges 10 GB of storage and 100 FIL as collateral. In order for your pledge to be recorded on-chain, it needs to be accompanied by gas units, specified by price (of each gas unit, in FIL) and limit (maximum number of gas units you're willing to spend). When successful, it returns the miner address of the newly created miner: 
     ```shell
     go-filecoin miner create 10 100 --from=${MINER_OWNER_ADDR} --price=0 --limit=1000    # this may take a minute
     ```
+Note: If this step hangs, double-check that your `price` is less than `$YOUR_WALLET_BALANCE / LIMIT`.
+
 1. After running `miner create`, there will be a lag of about 30 seconds as the block gets mined. Wait for the command to finish, then run:
     ```shell
     go-filecoin mining start
