@@ -89,9 +89,7 @@ and return `Status: accepted`. Currently, deals will fail if the data exceeds wh
 
 ## Send data and pay miner
 
-Your data is automatically transferred to a staging area via the underlying [bitswap](https://github.com/ipfs/specs/tree/master/bitswap) mechanism (implementation from IPFS) of Filecoin. Miners will now be required to store your files on their machines and begin the sealing/proving process. Under the hood, Filecoin has an auto-sealer running that automatically fires off the sealing process at some specified interval (set during the `init` phase, or else set at a default interval of 120 seconds) to take all data in the miner's staging area and seal it into the miner's pledged storage sectors.
-
-The payment mechanisms for storage have not yet been implemented, so currently you get to store your data on someone else's device for free!
+Your data is automatically transferred to a staging area via the underlying [bitswap](https://github.com/ipfs/specs/tree/master/bitswap) mechanism (implementation from IPFS) of Filecoin. Miners will now be required to store your files on their machines and begin the sealing/proving process. Under the hood, filecoin miners automatically fire off a sealing process at some configured interval (default 120 seconds) to take all data in the miner's staging area and seal it into the miner's pledged storage sectors.  Your deal status will move to "staged" at this point.  After sealing is complete and the miner posts its commitment to the chain your deal status will move to "posted".
 
 ## Retrieve your data
 
