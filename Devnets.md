@@ -6,13 +6,12 @@ Both are subject to _**frequent downtimes**_ for a variety of reasons, including
 
 At the moment, **this is the network to use by default, for testing and experimenting**. Nodes are deployed from master manually.
 
-TODO: Update these URLs
-- Faucet: http://nightly.kittyhawk.wtf:9797/
-- Dashboard: http://nightly.kittyhawk.wtf:8010/
-- Genesis File: http://nightly.kittyhawk.wtf:8020/genesis.car
-- Block explorer: http://nightly.kittyhawk.wtf:8000/
-- Prometheus Endpoint: http://nightly.kittyhawk.wtf:9082/metrics
-- Connected Nodes PeerID's: http://nightly.kittyhawk.wtf:9082/nodes
+- Faucet: http://user.kittyhawk.wtf:9797/
+- Dashboard: http://user.kittyhawk.wtf:8010/
+- Genesis File: http://user.kittyhawk.wtf:8020/genesis.car
+- Block explorer: http://user.kittyhawk.wtf:8000/
+- Prometheus Endpoint: http://user.kittyhawk.wtf:9082/metrics
+- Connected Nodes PeerID's: http://user.kittyhawk.wtf:9082/nodes
 
 The [Getting Started](Getting-Started) page contains
 instructions for connecting your nodes to this network.
