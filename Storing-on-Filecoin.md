@@ -85,7 +85,7 @@ Now, let's propose a storage deal. You'll need to include these 4 parameters:
 go-filecoin client propose-storage-deal <miner> <data> <ask> <duration>
 ```
 If the deal is proposed correctly, it will automatically be accepted 
-and return `Status: accepted`. Currently, deals will fail if the data exceeds what that miner has available.
+and return `Status: accepted`. Currently, deals will fail if the data exceeds what that miner has available. Deals will also fail if your node's wallet balance is insufficient to cover the asking cost over the proposed data size and duration.
 
 ## Send data and pay miner
 
