@@ -87,20 +87,6 @@ go-filecoin client propose-storage-deal <miner> <data> <ask> <duration>
 If the deal is proposed correctly, it will automatically be accepted 
 and return `Status: accepted`. Currently, deals will fail if the data exceeds what that miner has available.
 
-### Troubleshooting
-
-If you have trouble proposing deals, you may need to identify a different storage miner. This step requires a bit of help from your friends. 
-
-<!-- Today, there will be two types of miners on the network: the devnet bootstrap nodes and your fellow participants. Once you connect to the devnet, you will be able to propose deals directly to these nodes. You can recognize these nodes because their asks all have a size of `3221225472` bytes and a price of `1`. However, due to some DHT discovery issues, you will need to perform additional steps to propose deals to your fellow participants' miner nodes. -->
-
-1. Get a `<multiaddr>` from a qualified miner. To do so, find a human in the Matrix chat room to make a deal with. Kindly request that person to run `go-filecoin id` and give you on of the address in the "Addresses" field. They'll need to make an ask and be actively mining.  IMPORTANT: unless that person has a public IP they should provide you with a "circuit relay" address.  By default a few of their addresses will be circuit relay addresses.  You can tell an address is a circuit relay address because it will contain the string `/p2p-circuit/` and will be almost twice as long as other addresses.
-
-2. Connect to that `<multiaddr>` explicitly by running:
-```Shell
-go-filecoin swarm connect <multiaddr>
-```
-3. Continue with `propose-storage-deal` as listed above.
-
 ## Send data and pay miner
 
 Your data is automatically transferred to a staging area via the underlying [bitswap](https://github.com/ipfs/specs/tree/master/bitswap) mechanism (implementation from IPFS) of Filecoin. Miners will now be required to store your files on their machines and begin the sealing/proving process. Under the hood, Filecoin has an auto-sealer running that automatically fires off the sealing process at some specified interval (set during the `init` phase, or else set at a default interval of 120 seconds) to take all data in the miner's staging area and seal it into the miner's pledged storage sectors.
