@@ -87,6 +87,7 @@ It may take several minutes for your node to sync and validate the existing bloc
 
 _Need help? See [Troubleshooting & FAQ](Troubleshooting-&-FAQ) or [#fil-dev on Matrix chat](https://riot.im/app/#/room/#fil-dev:matrix.org)._
 
+<!-- Nicknames removed from stats dashboard
 ## Name your Filecoin node
 
 By default, nodes are referenced by long, alphanumeric node IDs. You can give your node a human-readable nickname.
@@ -100,16 +101,17 @@ By default, nodes are referenced by long, alphanumeric node IDs. You can give yo
     ```Shell
     go-filecoin config heartbeat.nickname
     ````
+-->
 
 ## Start streaming activity from your node
 
-We have a few awesome visualization tools to understand what's happening on the Filecoin network: the [Network Stats](https://stats.kittyhawk.wtf/), [Dashboard](http://user.kittyhawk.wtf:8010/) and [block explorer](Block-Explorer). 
+We have a few visualization tools to understand what's happening on the Filecoin network: the [Network Stats](https://stats.kittyhawk.wtf/) and [block explorer](Block-Explorer). 
 
-To see your node on the network stats or dashboard, you'll need to opt in to streaming your node's logs. Open a new Terminal window and run:
+To see your node on the network stats, you'll need to opt in to streaming your node's logs. Open a new Terminal window and run:
 ```Shell
 go-filecoin config heartbeat.beatTarget "/dns4/stats-infra.kittyhawk.wtf/tcp/8080/ipfs/QmUWmZnpZb6xFryNDeNU7KcJ1Af5oHy7fB9npU67sseEjR"
 ```
-Now you can go to the [Filecoin Dashboard](http://user.kittyhawk.wtf:8010/) and watch your node reach consensus with the rest of the network. There's no need to restart your node for config changes to take effect.
+Now you can go to the [Network Stats](https://stats.kittyhawk.wtf/) and watch your node reach consensus with the rest of the network. There's no need to restart your node for config changes to take effect.
 
 ## Get FIL from the Filecoin faucet
 
