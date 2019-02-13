@@ -56,7 +56,7 @@ go run ./build/*.go install
 1. Initialize go-filecoin and start the daemon. The `--devnet-user` flag connects you to our main devnet.
     ```Shell
     go-filecoin init --devnet-user --genesisfile=http://user.kittyhawk.wtf:8020/genesis.car
-    env FIL_USE_SMALL_SECTORS=true go-filecoin daemon
+    env FIL_USE_SMALL_SECTORS=false go-filecoin daemon
     ```
     This should return "My peer ID is `<peerID>`", where `<peerID>` is a long [CID](https://github.com/filecoin-project/specs/blob/master/definitions.md#cid) string starting with "Qm".
 
