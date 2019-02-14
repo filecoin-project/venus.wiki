@@ -66,7 +66,7 @@ go run ./build/*.go install
     ```
     This should return "My peer ID is `<peerID>`", where `<peerID>` is a long [CID](https://github.com/filecoin-project/specs/blob/master/definitions.md#cid) string starting with "Qm".
 
-    Note: if you're a developer and wish to connect to the _nightly_ devnet rather than _user_ devnet, you must configure your node to use small sectors.
+    Note: if you're a developer and wish to connect to the _nightly_ devnet rather than _user_ devnet, you must configure your node to use small sectors, and build from the `devnet-nightly` tag.
     ```Shell
     env FIL_USE_SMALL_SECTORS=true go-filecoin daemon
     ````
