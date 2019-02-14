@@ -78,7 +78,7 @@ Let's submit an ask order!
    
 1. Add an ask at a price of 0.01 FIL/byte/block, valid for 5 blocks, with a message gas price of 0 FIL/unit and limit of 1000 gas units:
     ```shell
-    go-filecoin miner set-price --from=$MINER_OWNER_ADDR --miner=$MINER_ADDR --price=0 --limit=1000 0.01 2880 # output: CID of the ask
+    go-filecoin miner set-price --from=$MINER_OWNER_ADDR --miner=$MINER_ADDR --price=0 --limit=1000 0.000000001 2880 # output: CID of the ask
     ```
 1. Once you have placed the order, wait for the block containing your ask to be mined (around 30 seconds), and then check `client list-asks` to confirm that your ask has been added (look for your $MINER_ADDR):
     ```Shell
