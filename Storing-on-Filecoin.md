@@ -80,7 +80,7 @@ Now, let's propose a storage deal. You'll need to include these 4 parameters:
 * `<miner>` address of the miner from `list-asks`
 * `<data>` CID of the imported data that you want to store
 * `<ask>` ID of the ask, also from `list-asks` (usually 0)
-* `<duration>` how long you want to store (in # of ~30sec blocks). For example, storing for 1 week (2 blocks/min * 60 min/hr * 24 hr/day * 7 days/week) = 20,160 blocks.
+* `<duration>` how long you want to store (in # of ~30sec blocks). For example, storing for 1 day (2 blocks/min * 60 min/hr * 24 hr/day) = 2880 blocks.
 ```Shell
 go-filecoin client propose-storage-deal <miner> <data> <ask> <duration>
 ```
