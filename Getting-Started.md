@@ -88,7 +88,6 @@ It may take several minutes for your node to sync and validate the existing bloc
 
 _Need help? See [Troubleshooting & FAQ](Troubleshooting-&-FAQ) or [#fil-dev on Matrix chat](https://riot.im/app/#/room/#fil-dev:matrix.org)._
 
-<!-- Nicknames removed from stats dashboard
 ## Name your Filecoin node
 
 By default, nodes are referenced by long, alphanumeric node IDs. You can give your node a human-readable nickname.
@@ -102,7 +101,6 @@ By default, nodes are referenced by long, alphanumeric node IDs. You can give yo
     ```Shell
     go-filecoin config heartbeat.nickname
     ````
--->
 
 ## Start streaming activity from your node
 
