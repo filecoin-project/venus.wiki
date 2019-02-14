@@ -31,7 +31,7 @@ After you `init` the Filecoin node and run the go-filecoin daemon, you can creat
     *Note: This step may take about a minute to process, but if it hangs for longer, double-check that `price` is less than `$YOUR_WALLET_BALANCE / LIMIT`.*
 
     ```shell
-    go-filecoin miner create 10 100 --price=0 --limit=1000 --peerid `go-filecoin id | jq '.ID'`   # this may take a minute
+    go-filecoin miner create 10 100 --price=0 --limit=1000 --peerid `go-filecoin id | jq -r '.ID'`   # this may take a minute
     ```
 1. Once the miner is created, we can run the following to start mining:
     ```shell
