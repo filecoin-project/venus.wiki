@@ -26,7 +26,10 @@ In the current implementation, we focus mostly on storage miners. A storage mine
 
 After you `init` the Filecoin node and run the go-filecoin daemon, you can create a miner. By default, Filecoin nodes are not set up to mine. (See [Getting Started](Getting-Started) for how to initialize a Filecoin node).
 
-1. Create a miner that pledges 10 sectors (currently 256 MiB each) of storage and 100 FIL as collateral, with a message gas price of 0 FIL/unit and limit of 1000 gas units. (Note: If this step hangs, double-check that `price` is less than `$YOUR_WALLET_BALANCE / LIMIT`.) When successful, it returns the miner address of the newly created miner. 
+1. Create a miner that pledges 10 sectors (currently 256 MiB each) of storage and 100 FIL as collateral, with a message gas price of 0 FIL/unit and limit of 1000 gas units. When successful, it returns the miner address of the newly created miner.
+
+    *Note: This step may take a few minute to process, but if this step hangs for longer, double-check that `price` is less than `$YOUR_WALLET_BALANCE / LIMIT`.*
+
     ```shell
     go-filecoin miner create 10 100 --price=0 --limit=1000    # this may take a minute
     ```
