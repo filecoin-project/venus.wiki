@@ -26,13 +26,9 @@ In the current implementation, we focus mostly on storage miners. A storage mine
 
 After you `init` the Filecoin node and run the go-filecoin daemon, you can create a miner. By default, Filecoin nodes are not set up to mine. (See [Getting Started](Getting-Started) for how to initialize a Filecoin node).
 
-1. Export the default wallet address that will own the miner into a shell variable:
-    ```shell
-    export MINER_OWNER_ADDR=`go-filecoin wallet addrs ls`
-    ```
 1. Create a miner that pledges 10 sectors (currently 256 MiB each) of storage and 100 FIL as collateral, with a message gas price of 0 FIL/unit and limit of 1000 gas units. (Note: If this step hangs, double-check that `price` is less than `$YOUR_WALLET_BALANCE / LIMIT`.) When successful, it returns the miner address of the newly created miner. 
     ```shell
-    go-filecoin miner create 10 100 --from=${MINER_OWNER_ADDR} --price=0 --limit=1000    # this may take a minute
+    go-filecoin miner create 10 100 --price=0 --limit=1000    # this may take a minute
     ```
 1. After running `miner create`, there will be a lag of about 30 seconds as the block gets mined. Wait for the command to finish, then run:
     ```shell
