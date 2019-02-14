@@ -49,10 +49,6 @@ go run ./build/*.go install
 
 ## Start running Filecoin
 
-1. If you installed from source, make sure you are in the go-filecoin directory:
-    ```Shell
-    cd $GOPATH/src/github.com/filecoin-project/go-filecoin
-    ```
 1. If you have run go-filecoin before, remove existing Filecoin initialization data:
     ```Shell
     rm -rf ~/.filecoin
