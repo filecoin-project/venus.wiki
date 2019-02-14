@@ -59,7 +59,7 @@ go run ./build/*.go install
     go-filecoin init --devnet-user --genesisfile=http://user.kittyhawk.wtf:8020/genesis.car
     ```
 
-1. Start your daemon.
+1. Start your go-filecoin daemon.
     ```Shell
     go-filecoin daemon
     ```
