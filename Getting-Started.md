@@ -41,7 +41,8 @@ Follow the steps in [go-filecoin README](https://github.com/filecoin-project/go-
 Skip this step if you are installing for the first time. To update `go-filecoin` in the future:
 ```Shell
 cd $GOPATH/src/github.com/filecoin-project/go-filecoin
-git pull origin master
+git fetch origin devnet-user -f
+git checkout devnet-user
 go run ./build/*.go deps
 go run ./build/*.go build
 go run ./build/*.go install
