@@ -43,7 +43,7 @@ Skip this step if you are installing for the first time. To update `go-filecoin`
 cd $GOPATH/src/github.com/filecoin-project/go-filecoin
 git fetch origin devnet-user -f
 git checkout devnet-user
-go run ./build/*.go deps
+FILECOIN_USE_PRECOMPILED_RUST_PROOFS=true go run ./build/*.go deps
 go run ./build/*.go build
 go run ./build/*.go install
 ```
