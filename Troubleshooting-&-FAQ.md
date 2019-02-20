@@ -52,13 +52,19 @@ You may see this error if you are building everything from source and not instal
 
     OS X Mojave moved the location of `stdlib.h` out of `/usr/include`.  This issue exists for other packages and there are several possible solutions suggested in this thread for [neovim issue #9050](https://github.com/neovim/neovim/issues/9050). Thanks to Filecoin community member *A_jinbin_filecoin.cn* for the link.
 
-### Miner create fails
+### Mining and deals
 
-* Make sure that your node has a valid wallet and the wallet has a nonzero balance.
+* **Miner create fails**
+    * Make sure that your node has a valid wallet and the wallet has a nonzero balance.
+    * Make sure that your node is connected to the swarm/network. If the daemon has been restarted, run `swarm connect`.
 
-* If `miner create` hangs, make sure that your node is connected to the swarm/network. If the daemon has been restarted and the `swarm connect` command was not re-run, it will cause this issue.
+* **Transaction hangs (message never mined)**
+    * If running two nodes on the same machine and you see something like `ERROR consensus.: Nonce too high: 5 0 <UnknownActor (0xc0137edda0); balance: 1000000; nonce: 0>`, you probably tried to create a miner at least once before. This updated the local nonce, even though the creation may have failed. Your nonce is too high for valid mining. *There is no known way around this except recreating the node.*
+    * If only running a single node, this problem is unobservable to you at present (the log message only appears in other nodes). If you suspect this, recreate your node.
 
-* For running two nodes on the same machine (for development purposes) if in the first node, you see something like `ERROR consensus.: Nonce too high: 5 0 <UnknownActor (0xc0137edda0); balance: 1000000; nonce: 0>`, you probably tried to create a miner at least once before. This updates the nonce each time, even though the creation may have failed, or exited, or was killed before creation succeeded. It means that the nonce is too high for valid mining. There is no known way around this except recreating the node.
+* **Proposing deal fails: error creating payment: context deadline exceeded**
+    * Deals are proposed directly to the miner in question (off-chain), so your node needs a direct connection to the miner, e.g. to create a payment channel. The miner is offline or otherwise inaccessible to you. Try another miner.
+
 
 ### Daemon won't start
 
