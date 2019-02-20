@@ -64,6 +64,7 @@ You may see this error if you are building everything from source and not instal
 
 * **Proposing deal fails: error creating payment: context deadline exceeded**
     * Deals are proposed directly to the miner in question (off-chain), so your node needs a direct connection to the miner, e.g. to create a payment channel. The miner is offline or otherwise inaccessible to you. Try another miner.
+    * The maximum piece (i.e. file) size must be less than the miner sector size, currently 256Mib.
 
 
 ### Daemon won't start
