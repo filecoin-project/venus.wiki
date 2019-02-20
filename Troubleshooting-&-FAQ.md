@@ -59,13 +59,15 @@ You may see this error if you are building everything from source and not instal
     * Make sure that your node is connected to the swarm/network. If the daemon has been restarted, run `swarm connect`.
 
 * **Transaction hangs (message never mined)**
-    * If running two nodes on the same machine and you see something like `ERROR consensus.: Nonce too high: 5 0 <UnknownActor (0xc0137edda0); balance: 1000000; nonce: 0>`, you probably tried to create a miner at least once before. This updated the local nonce, even though the creation may have failed. Your nonce is too high for valid mining. *There is no known way around this except recreating the node.*
-    * If only running a single node, this problem is unobservable to you at present (the log message only appears in other nodes). If you suspect this, recreate your node.
+    * If running two nodes on the same machine and you see something like `ERROR consensus.: Nonce too high: 5 0 <UnknownActor (0xc0137edda0); balance: 1000000; nonce: 0>`, you probably tried to create a miner at least once before. This updated the local nonce, even though the creation may have failed. Your nonce is too high for valid mining. *There is no known way around this except re-initing the node.*
+    * If only running a single node, this problem is unobservable to you at present (the log message only appears in other nodes). If you suspect this, re-init your node.
 
-* **Proposing deal fails: error creating payment: context deadline exceeded**
+* **Proposing deal fails: error sending proposal: context deadline exceeded**
     * Deals are proposed directly to the miner in question (off-chain), so your node needs a direct connection to the miner, e.g. to create a payment channel. The miner is offline or otherwise inaccessible to you. Try another miner.
     * The maximum piece (i.e. file) size must be less than the miner sector size, currently 256Mib.
 
+* **Proposing deal fails: error creating payment: context deadline exceeded**
+    * Our best guess is that a prior message failed to be mined, but increased your actor's nonce. Tracking in [#1936](https://github.com/filecoin-project/go-filecoin/issues/1936). You probably need to re-init your node.
 
 ### Daemon won't start
 
