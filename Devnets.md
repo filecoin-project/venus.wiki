@@ -36,10 +36,10 @@ is for people contributing to `go-filecoin`. You should probably avoid it unless
 Deployed via CI by tagging a commit with `redeploy_test_devnet`. **This network
 is for people working on infra. You should probably avoid it unless that describes you.**
 
-- Faucet: http://test.kittyhawk.wtf:9797/
+- Faucet: https://faucet.test.kittyhawk.wtf/
 - Dashboard: http://test.kittyhawk.wtf:8010/
-- Genesis File: http://test.kittyhawk.wtf:8020/genesis.car
-- Block explorer: http://test.kittyhawk.wtf:8000/
+- Genesis File: https://genesis.test.kittyhawk.wtf/genesis.car
+- Block explorer: https://explorer.test.kittyhawk.wtf/
 - Prometheus Endpoint: http://test.kittyhawk.wtf:9082/metrics
 - Connected Nodes PeerID's: http://test.kittyhawk.wtf:9082/nodes
 - Sector size: **not stable**
