@@ -113,7 +113,7 @@ To see your node on the network stats, you'll need to opt in to streaming your n
 ```Shell
 go-filecoin config heartbeat.beatTarget "/dns4/stats-infra.kittyhawk.wtf/tcp/8080/ipfs/QmUWmZnpZb6xFryNDeNU7KcJ1Af5oHy7fB9npU67sseEjR"
 ```
-Now you can go to the [Network Stats](https://stats.kittyhawk.wtf/) and watch your node reach consensus with the rest of the network. There's no need to restart your node for config changes to take effect.
+Restart the currently running `go-filecoin daemon` process and then go to the [Network Stats](https://stats.kittyhawk.wtf/) and watch your node reach consensus with the rest of the network. There's no need to restart your node for config changes to take effect.
 
 ## Get FIL from the Filecoin faucet
 
