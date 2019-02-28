@@ -23,10 +23,10 @@ instructions for connecting your nodes to this network.
 Deployed from master by CI every day at 0600 UTC. **This network
 is for people contributing to `go-filecoin`. You should probably avoid it unless that describes you.**
 
-- Faucet: http://nightly.kittyhawk.wtf:9797/
+- Faucet: https://faucet.nightly.kittyhawk.wtf/
 - Dashboard: http://nightly.kittyhawk.wtf:8010/
-- Genesis File: http://nightly.kittyhawk.wtf:8020/genesis.car
-- Block explorer: http://nightly.kittyhawk.wtf:8000/
+- Genesis File: https://genesis.nightly.kittyhawk.wtf/genesis.car
+- Block explorer: https://explorer.nightly.kittyhawk.wtf/
 - Prometheus Endpoint: http://nightly.kittyhawk.wtf:9082/metrics
 - Connected Nodes PeerID's: http://nightly.kittyhawk.wtf:9082/nodes
 - Sector size: **1KiB**
