@@ -13,6 +13,7 @@ At the moment, **this is the network to use by default, for testing and experime
 - Block explorer: http://user.kittyhawk.wtf:8000/
 - Prometheus Endpoint: http://user.kittyhawk.wtf:9082/metrics
 - Connected Nodes PeerID's: http://user.kittyhawk.wtf:9082/nodes
+- Git SHA: 6914061e22bb8725182e5496b1286c914b5b9c26
 - Sector size: **256MiB**
 
 The [Getting Started](Getting-Started) page contains
