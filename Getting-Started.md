@@ -1,4 +1,4 @@
-This is a step-by-step guide for installing and running a Filecoin node connected to the user devnet on your computer. Subsequent tutorials explain how to [mine Filecoin](Mining-Filecoin) or [store data](Storing-on-Filecoin) with your node.
+This is a step-by-step guide for installing and running a Filecoin node connected to the [User Devnet](Devnets#user) on your computer. Subsequent tutorials explain how to [mine Filecoin](Mining-Filecoin) or [store data](Storing-on-Filecoin) with your node.
 
 ## Table of Contents
 
@@ -39,7 +39,8 @@ Use these steps to install filecoin:
 1. Ensure you have the correct code for joining the user devnet. (Note: these will be tags or branches in the future)
     ```shell
     cd $GOPATH/src/github.com/filecoin-project/go-filecoin
-    git checkout 6914061
+    git fetch origin devnet-user -f
+    git checkout devnet-user
     ```
 
 1. Install dependencies
