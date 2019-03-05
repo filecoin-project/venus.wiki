@@ -1,4 +1,4 @@
-This is a step-by-step guide for installing and running a Filecoin node on your computer. Subsequent tutorials explain how to [mine Filecoin](Mining-Filecoin) or [store data](Storing-on-Filecoin) with your node.
+This is a step-by-step guide for installing and running a Filecoin node connected to the user devnet on your computer. Subsequent tutorials explain how to [mine Filecoin](Mining-Filecoin) or [store data](Storing-on-Filecoin) with your node.
 
 ## Table of Contents
 
