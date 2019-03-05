@@ -7,7 +7,6 @@ This is a step-by-step guide for installing and running a Filecoin node connecte
 * [Name your Filecoin node](#name-your-filecoin-node)
 * [Start streaming activity from your node](#start-streaming-activity-from-your-node)
 * [Get FIL from the Filecoin faucet](#get-fil-from-the-filecoin-faucet)
-* [Connect to another Filecoin Devnet or peer](#connect-to-another-filecoin-devnet-or-peer)
 
 ## Install Filecoin (and its dependencies)
 
