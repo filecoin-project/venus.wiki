@@ -33,26 +33,25 @@ We have two installation methods available:
 ### Installing from binary
 Coming soon.
 
-### Installing (or updating) from source
+### Installing from source
 
-Use these steps to install filecoin for the first time or update it after a new release.
+Use these steps to install filecoin:
 
-1. Ensure you have the correct code for joining the user devnet
+1. Ensure you have the correct code for joining the user devnet. (Note: these will be tags or branches in the future)
     ```shell
     cd $GOPATH/src/github.com/filecoin-project/go-filecoin
-    git fetch origin devnet-user -f
-    git checkout devnet-user
+    git checkout 6914061
     ```
 
 1. Install dependencies
     ```shell
-    FILECOIN_USE_PRECOMPILED_RUST_PROOFS=true go run ./build/*.go deps
+    FILECOIN_USE_PRECOMPILED_RUST_PROOFS=true go run ./build deps
     ```
 
 1. Build the project and install it
     ```shell
-    go run ./build/*.go build
-    go run ./build/*.go install
+    go run ./build build
+    go run ./build install
     ```
 
 ## Start running Filecoin
