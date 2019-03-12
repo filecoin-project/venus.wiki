@@ -43,6 +43,12 @@ Use these steps to install filecoin:
     git checkout devnet-user
     ```
 
+1. Install proof parameters in `/tmp/filecoin-proof-parameters`
+    ```shell
+    pushd proofs/rust-fil-proofs
+    ../bin/paramfetch check || ../bin/paramfetch fetch
+    popd
+    ```
 1. Install dependencies
     ```shell
     FILECOIN_USE_PRECOMPILED_RUST_PROOFS=true go run ./build deps
