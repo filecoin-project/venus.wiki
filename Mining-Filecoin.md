@@ -66,7 +66,7 @@ Let's set our price!
    
 1. We set our price to 0.000000001 FIL/byte/block, valid for 2880 blocks, with a message gas price of 0 FIL/unit and limit of 1000 gas units:
     ```shell
-    go-filecoin miner set-price --price=0 --limit=1000 0.000000001 2880 # output with include CID of the ask
+    go-filecoin miner set-price --price=0 --limit=1000 0.000000001 2880
     ```
 1. Once you have set your price, you can check `client list-asks` to see your ask (look for your miner address):
     ```Shell
