@@ -54,33 +54,21 @@ You can explore the Filecoin blockchain using the [Filecoin Block Explorer](http
 
 Many commands also support a `--enc=json` option for machine-readable output.
 
-## Create an ask
+## Set your price for storage
 
-In the Filecoin storage market, miners submit *ask orders* that provide some detail on their available storage space. Clients propose *deals* to miners for the files they want to store. Creating an _ask_ requires the following values:
-1. your miner address (created earlier in this tutorial via [Start Mining](#start-mining))
-1. your miner owner address (created automatically when you started the daemon)
+In the Filecoin storage market, miners run a command that sets their price for storage by creating an *ask order* that provide some detail on their available storage space and how much they are charging for storage. Clients propose *deals* to miners for the files they want to store. Setting a price requires the following values:
 1. the price at which you are willing to sell that much storage (in FIL/byte/block)
 1. the number of blocks for which this asking price is valid
 1. the price to pay for each gas unit consumed mining this message (in FIL)
 1. the maximum number of gas units to be consumed by this message
 
-Let's submit an ask order!
-
-1. Get the miner address, and export it into a variable:
-    ```Shell
-    export MINER_ADDR=`go-filecoin config mining.minerAddress | tr -d \"` 
-    ```
-
-1. Get the miner owner address, and export it into a variable:
-    ```shell
-    export MINER_OWNER_ADDR=`go-filecoin miner owner $MINER_ADDR`
-    ```
+Let's set our price!
    
-1. Add an ask at a price of 0.000000001 FIL/byte/block, valid for 2880 blocks, with a message gas price of 0 FIL/unit and limit of 1000 gas units:
+1. We set our price to 0.000000001 FIL/byte/block, valid for 2880 blocks, with a message gas price of 0 FIL/unit and limit of 1000 gas units:
     ```shell
-    go-filecoin miner set-price --from=$MINER_OWNER_ADDR --miner=$MINER_ADDR --price=0 --limit=1000 0.000000001 2880 # output: CID of the ask
+    go-filecoin miner set-price --price=0 --limit=1000 0.000000001 2880 # output with include CID of the ask
     ```
-1. Once you have placed the order, wait for the block containing your ask to be mined (around 30 seconds), and then check `client list-asks` to confirm that your ask has been added (look for your $MINER_ADDR):
+1. Once you have set your price, you can check `client list-asks` to see your ask (look for your miner address):
     ```Shell
     go-filecoin client list-asks --enc=json | jq 
     ```
