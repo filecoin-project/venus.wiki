@@ -19,7 +19,7 @@ We have two installation methods available:
 Coming soon.
 -->
 ### Installing from binary
-  - Go to the [filecoin Releases page on CircleCI](https://github.com/filecoin-project/go-filecoin/releases). 
+  - Go to the [filecoin Releases page on GitHub](https://github.com/filecoin-project/go-filecoin/releases). 
   - Click on the green "Latest release" below the "Tags" button
   - Click one one of the `.tar.gz` links that matches your architecture (OSX or Linux) 
   - Unzip the downloaded file
