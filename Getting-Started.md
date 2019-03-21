@@ -19,9 +19,9 @@ We have two installation methods available:
 Coming soon.
 -->
 ### Installing from binary
-  - Go to the [filecoin Releases page on GitHub](https://github.com/filecoin-project/go-filecoin/releases). 
+  - Go to the [go-filecoin Releases page on GitHub](https://github.com/filecoin-project/go-filecoin/releases). 
   - Click on the green "Latest release" below the "Tags" button
-  - Click one one of the `.tar.gz` links that matches your architecture (OSX or Linux) 
+  - Click on the `.tar.gz` link that matches your operating system (OSX or Linux) 
   - Unzip the downloaded file
   - Fire up your terminal (_Terminal.app_ on MacOS)
   - Create a directory for proofs parameters and fetch them via `paramfetch`
