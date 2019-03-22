@@ -32,10 +32,10 @@ is for people contributing to `go-filecoin`. You should probably avoid it unless
 - Connected Nodes PeerID's: http://nightly.kittyhawk.wtf:9082/nodes
 - Sector size: **1KiB**
 
-### Test (for Infra)
+### Test (for Infra and pre-release testing)
 
-Deployed via CI by tagging a commit with `redeploy_test_devnet`. **This network
-is for people working on infra. You should probably avoid it unless that describes you.**
+Deployed via CI by tagging a commit with `testnet-{d}.{d}.{d}` where d is a positive integer. **This network
+is for people working on infra or testing a pre-release. You should probably avoid it unless that describes you.**
 
 - Faucet: https://faucet.test.kittyhawk.wtf/
 - Dashboard: http://test.kittyhawk.wtf:8010/
@@ -46,7 +46,7 @@ is for people working on infra. You should probably avoid it unless that describ
 - Sector size: **not stable**
 
 ## Configuration
-Both the Test and Nightly networks run with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 1016 bytes of a sector. Because of this, users connecting to the these networks must:
+The Nightly network runs with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 1016 bytes of a sector. Because of this, users connecting to the these networks must:
 
 - Set `FIL_USE_SMALL_SECTORS=true` before starting the daemon, else risk experiencing undefined behavior.
 - Only store files that are <= 1016 bytes.
