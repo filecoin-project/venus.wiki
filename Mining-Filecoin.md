@@ -31,7 +31,7 @@ After you `init` the Filecoin node and run the go-filecoin daemon, you can creat
     *Note: This step may take about a minute to process, but if it hangs for longer, double-check that `price` is less than `$YOUR_WALLET_BALANCE / LIMIT`.*
 
     ```shell
-    go-filecoin miner create 10 100 --price=0 --limit=1000 --peerid `go-filecoin id | jq -r '.ID'`   # this may take a minute
+    go-filecoin miner create 10 100 --gas-price=0 --gas-limit=1000 --peerid `go-filecoin id | jq -r '.ID'`   # this may take a minute
     ```
 1. Once the miner is created, we can run the following to start mining:
     ```shell
@@ -66,7 +66,7 @@ Let's set our price!
    
 1. We set our price to 0.000000001 FIL/byte/block, valid for 2880 blocks, with a message gas price of 0 FIL/unit and limit of 1000 gas units:
     ```shell
-    go-filecoin miner set-price --price=0 --limit=1000 0.000000001 2880
+    go-filecoin miner set-price --gas-price=0 --gas-limit=1000 0.000000001 2880
     ```
 1. Once you have set your price, you can check `client list-asks` to see your ask (look for your miner address):
     ```Shell
