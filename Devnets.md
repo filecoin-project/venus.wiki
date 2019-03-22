@@ -43,13 +43,25 @@ is for people working on infra or testing a pre-release. You should probably avo
 - Block explorer: https://explorer.test.kittyhawk.wtf/
 - Prometheus Endpoint: http://test.kittyhawk.wtf:9082/metrics
 - Connected Nodes PeerID's: http://test.kittyhawk.wtf:9082/nodes
-- Sector size: **not stable**
+- Sector size: **256MiB**
 
 ## Configuration
+### Nightly 
+`FIL_USE_SMALL_SECTORS = true`  
+`auto-seal-interval-seconds 300`  
+
 The Nightly network runs with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 1016 bytes of a sector. Because of this, users connecting to the these networks must:
 
 - Set `FIL_USE_SMALL_SECTORS=true` before starting the daemon, else risk experiencing undefined behavior.
 - Only store files that are <= 1016 bytes.
+
+### Test 
+`FIL_USE_SMALL_SECTORS` is not set   
+`auto-seal-interval-seconds 300`  
+
+### User 
+`FIL_USE_SMALL_SECTORS` is not set  
+`auto-seal-interval-seconds 300`  
 
 ## Network Health
 To get an idea of the state of each network, you can visit the network dashboard (port 8010).
