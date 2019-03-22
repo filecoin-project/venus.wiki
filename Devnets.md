@@ -34,7 +34,7 @@ is for people contributing to `go-filecoin`. You should probably avoid it unless
 
 ### Test (for Infra and pre-release testing)
 
-Deployed via CI by tagging a commit with `testnet-{d}.{d}.{d}` where d is a positive integer. **This network
+Deployed via CI by tagging a commit with `test-devnet-{d}.{d}.{d}` where d is a positive integer. **This network
 is for people working on infra or testing a pre-release. You should probably avoid it unless that describes you.**
 
 - Faucet: https://faucet.test.kittyhawk.wtf/
