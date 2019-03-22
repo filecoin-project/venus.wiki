@@ -27,8 +27,8 @@ Coming soon.
   - Create a directory for proofs parameters and fetch them via `paramfetch`
     ```Shell
     mkdir -p /tmp/filecoin-proof-parameters
-    ./paramfetch fetch 
-    # answer 'y' twice
+    ./paramfetch
+    # answer 'y' eight times
     ```
   - Add `go-filecoin` to your path by opening the `filecoin` folder inside your Terminal and running:
     ```Shell
