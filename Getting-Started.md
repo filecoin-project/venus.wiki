@@ -29,6 +29,7 @@ Coming soon.
     mkdir -p /tmp/filecoin-proof-parameters
     ./paramfetch
     # answer 'y' eight times
+    # be warned, each fetch takes a while
     ```
   - Add `go-filecoin` to your path by opening the `filecoin` folder inside your Terminal and running:
     ```Shell
