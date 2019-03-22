@@ -27,9 +27,8 @@ Coming soon.
   - Create a directory for proofs parameters and fetch them via `paramfetch`
     ```Shell
     mkdir -p /tmp/filecoin-proof-parameters
-    ./paramfetch
-    # answer 'y' eight times
-    # be warned, each fetch takes a while
+    ./paramfetch -a
+    # be warned, this can take a long time
     ```
   - Add `go-filecoin` to your path by opening the `filecoin` folder inside your Terminal and running:
     ```Shell
@@ -57,7 +56,7 @@ Use these steps to install filecoin:
     ```shell
     mkdir -p /tmp/filecoin-proof-parameters/
     pushd proofs/rust-fil-proofs
-    ../bin/paramfetch fetch
+    ../bin/paramfetch -a
     popd
     ```
 1. Install dependencies
