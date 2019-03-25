@@ -41,7 +41,7 @@ Use these steps to install filecoin:
 
 1. Build dependencies
    - golang `1.12.1`
-   - rust toolchain `nightly-2018-12-06` (for bls-signatures)
+   - rust/rustup ([follow the instructions on rust-fil-proofs](https://github.com/filecoin-project/rust-fil-proofs#install-and-configure-rust))
    - pkg-config
    - jq
 
