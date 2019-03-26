@@ -73,9 +73,18 @@ You may see this error if you are building everything from source and not instal
 
 * If you see `Error: failed to load config file: failed to read config file at "~/.filecoin/config.json": invalid checksum` when trying to start a daemon, check that the defaultAddress and miner.address are correct in config.json.
 
-### Network
-* **How do I connect to the network?<br />**
-See `go-filecoin swarm --help`.  In order to connect to a particular network, you must have initialized your filecoin repodir with the right genesis.car file for that network.
+### Issues connecting to a network
+* **How do I connect to the network?**
+
+    See `go-filecoin swarm --help`.  In order to connect to a particular network, you must have the correct binary (or source code) and you need to have initialized your filecoin repodir with the right genesis.car file for that network.
+
+* **I'm receiving a lot of errors when I connect to user-devnet or test-devnet**
+
+    Seeing an error such as
+    ```
+    code not at same version: GIT_SHA does not match DIFFERENT_GIT_SHA, disconnecting from peer: 
+    ```
+    or a lot of errors during validation of blocks during chain syncing. This means that your binary or source code is not at the correct version for the devnet you'd like to join. To join a devnet, download the latest release for that devnet in the [Releases](https://github.com/filecoin-project/go-filecoin/releases) section of the repository and follow the directions in [Getting Started](#Getting-Started) sections of the wiki.
 
 ### Upgrading
 
