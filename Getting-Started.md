@@ -136,13 +136,13 @@ During early testing, you can obtain mock FIL from the Filecoin faucet. The "fau
 All balances of FIL are stored in wallets. When a node is newly created, it will have a Filecoin wallet with a balance of 0 FIL.
 1. Let's get you some FIL. Get your wallet address:
     ```Shell
-    go-filecoin wallet addrs ls
+    go-filecoin address ls
     ```
 1. The output should be a long alphanumeric string. Go to the User Devnet faucet at [http://user.kittyhawk.wtf:9797](http://user.kittyhawk.wtf:9797) and submit that wallet address. It will take a minute for the FIL to land in your wallet.
 
     1. Alternatively, you can tap the faucet from the command line:
         ```Shell
-        export WALLET_ADDR=`go-filecoin wallet addrs ls`    # fetch your wallet address into a handy variable
+        export WALLET_ADDR=`go-filecoin address ls`    # fetch your wallet address into a handy variable
         MESSAGE_CID=`curl -X POST -F "target=${WALLET_ADDR}" "http://user.kittyhawk.wtf:9797/tap" | cut -d" " -f4`
         ```
 1. The faucet will provide you with a message CID. The message should be processed in about 30 seconds. You can run the following command to wait for confirmation:
