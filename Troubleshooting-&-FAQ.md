@@ -84,7 +84,7 @@ You may see this error if you are building everything from source and not instal
     ```
     code not at same version: GIT_SHA does not match DIFFERENT_GIT_SHA, disconnecting from peer: 
     ```
-    or a lot of errors during validation of blocks during chain syncing. This means that your binary or source code is not at the correct version for the devnet you'd like to join. To join a devnet, download the latest release for that devnet in the [Releases](https://github.com/filecoin-project/go-filecoin/releases) section of the repository and follow the directions in [Getting Started](#Getting-Started) sections of the wiki.
+    or seeing a lot of errors during validation of blocks during chain syncing means that your binary or source code is not at the correct version for the devnet you'd like to join. To join a devnet, download the latest release for that devnet in the [Releases](https://github.com/filecoin-project/go-filecoin/releases) section of the repository and follow the directions in [Getting Started](#Getting-Started) sections of the wiki.
 
 ### Upgrading
 
