@@ -19,8 +19,7 @@ We have two installation methods available:
 Coming soon.
 -->
 ### Installing from binary
-  - Go to the [go-filecoin Releases page on GitHub](https://github.com/filecoin-project/go-filecoin/releases). 
-  - Click on the green "Latest release" below the "Tags" button
+  - Go to the latest release for [go-filecoin Releases page on GitHub](https://github.com/filecoin-project/go-filecoin/releases/latest). 
   - Click on the `.tar.gz` link that matches your operating system (OSX or Linux) 
   - Unzip the downloaded file
   - Fire up your terminal (_Terminal.app_ on MacOS)
