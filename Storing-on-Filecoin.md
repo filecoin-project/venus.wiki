@@ -46,7 +46,7 @@ You can also import and view files from your computer:
 export CID=`go-filecoin client import ~/Desktop/sample-data-master/camel.jpg`
 
 # View imported image
-go-filecoin client cat $CID > image.png && open image.png
+go-filecoin client cat $CID > image.jpg && open image.jpg
 ```
 
 ## Propose a storage deal
