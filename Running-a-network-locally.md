@@ -107,7 +107,7 @@ of commands agasint different filecoin repos.
 Localnet goes a bit further and handles the constructoins of miners nodes, which you will have to do manually if using
 gengen. All configuration for localnet can be found in the README linked above.
 
-You will need to build `localnet`, and it's only captable with `go-filecoin` binaries built from the same commit. Building
+You will need to build `localnet`, and it's only compatible with `go-filecoin` binaries built from the same commit. Building
 is easy though.
 
 ```
