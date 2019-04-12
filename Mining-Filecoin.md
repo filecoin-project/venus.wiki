@@ -18,7 +18,7 @@ One key difference between Proof-of-Work systems (such as Bitcoin) and Filecoin 
 The Filecoin network will have multiple types of miners:
 * Storage miners
 * Retrieval miners
-* Repair miners
+* Repair miners (later)
 
 In the current implementation, we focus mostly on storage miners. A storage miner sells storage capacity in exchange for filecoin.
 
