@@ -24,7 +24,9 @@ In the current implementation, we focus mostly on storage miners. A storage mine
 
 ## Start mining
 
-After you `init` the Filecoin node and run the go-filecoin daemon, you can create a miner. By default, Filecoin nodes are not set up to mine. (See [Getting Started](Getting-Started) for how to initialize a Filecoin node).
+After you `init` the Filecoin node and run the go-filecoin daemon, you can create a miner. By default, Filecoin nodes are not set up to mine. (See [Getting Started](Getting-Started) for how to initialize a Filecoin node). Mining blocks on the Filecoin network requires committing storage capacity to the network. Blocks are mined, and block rewards earned, in proportion to the amount of storage committed.
+
+A prospective miner begins by pledging one or more "sectors" of storage. A pledge involves sending a message on the Filecoin blockchain. Like Ethereum, messages cost "gas" to process, and each message specifies the maximum number of gas units it will consume, and a price per unit in FIL (Filecoin network tokens). For now, we can specify some fairly arbitrary numbers for these.
 
 1. Create a miner that pledges 10 sectors (currently 256 MiB each) of storage and 100 FIL as collateral, with a message gas price of 0 FIL/unit and limit of 1000 gas units. When successful, it returns the miner address of the newly created miner.
 
@@ -37,7 +39,7 @@ After you `init` the Filecoin node and run the go-filecoin daemon, you can creat
     ```shell
     go-filecoin mining start
     ```
-:star2: Congrats, you are now mining filecoin! For now, you are mining blocks that contain activity on the network. Let's take a detour to explore these blocks. (Or, to begin mining your unused storage, skip directly to [Create an ask](#create-an-ask).)
+:star2: Congrats, you are now mining blocks on the Filecoin network! Let's take a detour to explore these blocks. (Or, to begin mining your unused storage, skip directly to [Create an ask](#create-an-ask).)
 
 ## Explore mined blocks
 
