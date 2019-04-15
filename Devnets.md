@@ -47,20 +47,14 @@ is for people working on infra or testing a pre-release. You should probably avo
 
 ## Configuration
 ### Nightly 
-`FIL_USE_SMALL_SECTORS = true`  
 `auto-seal-interval-seconds 300`  
 
-The Nightly network runs with `FIL_USE_SMALL_SECTORS=true`, this means that the proofs system only ever seals the first 1016 bytes of a sector. Because of this, users connecting to the these networks must:
-
-- Set `FIL_USE_SMALL_SECTORS=true` before starting the daemon, else risk experiencing undefined behavior.
-- Only store files that are <= 1016 bytes.
+The Nightly network runs in test proofs mode which means sectors are only 1016 bytes. Because of this, only store files that are <= 1016 bytes.
 
 ### Test 
-`FIL_USE_SMALL_SECTORS` is not set   
 `auto-seal-interval-seconds 300`  
 
 ### User 
-`FIL_USE_SMALL_SECTORS` is not set  
 `auto-seal-interval-seconds 300`  
 
 ## Network Health
