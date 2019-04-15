@@ -47,9 +47,7 @@ is for people working on infra or testing a pre-release. You should probably avo
 
 ## Configuration
 ### Nightly 
-`auto-seal-interval-seconds 300`  
-
-The Nightly network runs in test proofs mode which means sectors are only 1016 bytes. Because of this, only store files that are <= 1016 bytes.
+`auto-seal-interval-seconds 300`
 
 ### Test 
 `auto-seal-interval-seconds 300`  
