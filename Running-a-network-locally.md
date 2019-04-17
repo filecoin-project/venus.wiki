@@ -88,7 +88,7 @@ go-filecoin $ peerid=$(./go-filecoin --enc=json id | jq -r '.ID')
 go-filecoin $ ./go-filecoin config mining.minerAddress $mineraddr
 go-filecoin $ walletaddr=$(./go-filecoin --enc=json wallet import ./fixtures/0.key | jq -r '.Addresses[0]')
 go-filecoin $ ./go-filecoin config wallet.defaultAddress $walletaddr
-go-filecoin $ ./go-filecoin miner update-peerid --from $walletaddr --gas-price 0 --gas-limit=300 $mineraddr $peerid
+go-filecoin $ ./go-filecoin miner update-peerid --from $walletaddr --gas-price 0.001 --gas-limit=300 $mineraddr $peerid
 go-filecoin $ ./go-filecoin mining start
 go-filecoin $ ./go-filecoin wallet balance $walletaddr
 ```
