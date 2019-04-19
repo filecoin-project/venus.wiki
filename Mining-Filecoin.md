@@ -5,7 +5,7 @@ This guide provides an overview of how mining works, and a step-by-step of how t
 * [What is mining?](#what-is-mining)
 * [Start mining](#start-mining)
 * [Explore mined blocks](#explore-mined-blocks)
-* [Create an ask](#create-an-ask)
+* [Set your price for storage](#set-your-price-for-storage)
 * [Accept a deal and get paid](#accept-a-deal-and-get-paid)
 * [Stop mining](#stop-mining)
 
@@ -39,7 +39,7 @@ A prospective miner begins by pledging one or more "sectors" of storage. A pledg
     ```shell
     go-filecoin mining start
     ```
-:star2: Congrats, you are now mining blocks on the Filecoin network! Let's take a detour to explore these blocks. (Or, to begin mining your unused storage, skip directly to [Create an ask](#create-an-ask).)
+:star2: Congrats, you are now mining blocks on the Filecoin network! Let's take a detour to explore these blocks. (Or, to begin mining your unused storage, skip directly to [Set your price for storage](#set-your-price-for-storage).)
 
 ## Explore mined blocks
 
