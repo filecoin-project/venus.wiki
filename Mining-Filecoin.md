@@ -28,6 +28,8 @@ After you `init` the Filecoin node and run the go-filecoin daemon, you can creat
 
 A prospective miner begins by pledging one or more "sectors" of storage. A pledge involves sending a message on the Filecoin blockchain. Like Ethereum, messages cost "gas" to process, and each message specifies the maximum number of gas units it will consume, and a price per unit in FIL (Filecoin network tokens). For now, we can specify some fairly arbitrary numbers for these.
 
+👉**Reminder:** You will not be able to mine until the chain has finished syncing. Currently, this can take several hours.
+
 1. Create a miner that pledges 10 sectors (currently 256 MiB each) of storage and 100 FIL as collateral, with a message gas price of 0 FIL/unit and limit of 1000 gas units. When successful, it returns the miner address of the newly created miner.
 
     *Note: This step may take about a minute to process, but if it hangs for longer, double-check that `gas-price` is less than `$YOUR_WALLET_BALANCE / LIMIT`.*
