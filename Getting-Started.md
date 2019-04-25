@@ -66,7 +66,7 @@ Use these steps to install filecoin:
 
 ## Start running Filecoin
 
-1. If you have run go-filecoin before, remove existing Filecoin repo (**this will deleted all previous filecoin data**):
+1. If you have run go-filecoin before, remove existing Filecoin repo (**this will delete all previous filecoin data**):
     ```Shell
     rm -rf ~/.filecoin
     ```
