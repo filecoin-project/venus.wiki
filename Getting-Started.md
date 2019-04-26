@@ -98,7 +98,7 @@ Use these steps to install filecoin:
 
 _Note: The daemon is now running indefinitely in its own Terminal (`Ctrl + C` to quit). To run other `go-filecoin` commands, you'll need to open a second Terminal tab or window (`Cmd + T` on Mac)._
 
-It may take several minutes for your node to sync and validate the existing blockchain, during which you'll observe intense activity on one CPU core.
+It may take several hours for your node to sync and validate the existing blockchain, during which you'll observe intense activity on one CPU core.
 
 _Need help? See [Troubleshooting & FAQ](Troubleshooting-&-FAQ) or [#fil-dev on Matrix chat](https://riot.im/app/#/room/#fil-dev:matrix.org)._
 
