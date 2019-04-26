@@ -155,6 +155,6 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
     go-filecoin wallet balance ${WALLET_ADDR}
     ```
 
-🎉 Congrats, you're now connected to Filecoin AND can begin mining or storing data on the Filecoin network! Next, choose your adventure: 
+🎉 Congrats, you're now connected to Filecoin! Your daemon is now busy syncing the chain, which can take several hours as of April 2019. After syncing is complete, you can begin mining or storing data on the Filecoin network! Next, choose your adventure: 
 - [Mining Filecoin](Mining-Filecoin)
 - [Storing Data](Storing-on-Filecoin)
