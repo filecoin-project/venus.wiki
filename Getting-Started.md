@@ -22,7 +22,7 @@ Coming soon.
   - Go to the latest release for [go-filecoin Releases page on GitHub](https://github.com/filecoin-project/go-filecoin/releases/latest). 
   - Click on the `.tar.gz` link that matches your operating system (OSX or Linux) 
   - Unzip the downloaded file
-  - Fire up your terminal (_Terminal.app_ on MacOS)
+  - Fire up your terminal (_Terminal.app_ on MacOS) and `cd` into your newly created `filecoin` directory.
   - Create a directory for proofs parameters and fetch them via `paramfetch`:
     ```Shell
     mkdir -p /tmp/filecoin-proof-parameters
