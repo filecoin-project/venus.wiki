@@ -155,7 +155,7 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
     ```
 
 ## Wait for chain sync
-🎉 Congrats, you're now connected to Filecoin! Your daemon is now busy syncing and validating the existing blockchain, which can take several hours as of April 2019. During this time, you'll observe intense activity on one CPU core. To follow along, you can run:
+🎉 Congrats, you're now connected to Filecoin! Your daemon is now busy syncing and validating the existing blockchain, which can take several hours as of April 2019. During this time, you'll observe intense activity on one CPU core. To watch your progress, run:
 ````Shell
 watch -n 10 'go-filecoin show block $(go-filecoin chain head | head -n 1)'
 ````
