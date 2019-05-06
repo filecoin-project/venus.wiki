@@ -7,6 +7,7 @@ This is a step-by-step guide for installing and running a Filecoin node connecte
 * [Name your Filecoin node](#name-your-filecoin-node)
 * [Start streaming activity from your node](#start-streaming-activity-from-your-node)
 * [Get FIL from the Filecoin faucet](#get-fil-from-the-filecoin-faucet)
+* [Wait for chain sync](#wait-for-chain-sync)
 
 ## Install Filecoin (and its dependencies)
 
@@ -93,12 +94,10 @@ Use these steps to install filecoin:
     go-filecoin ping <peerID>                # Pings the peer and displays round-trip latency.
     ```
 
-🎉 Woohoo! You are now running a Filecoin node and connected to the network. This is the anatomy of a basic node (plus a miner, which you'll create in the next step, [Mining Filecoin](Mining-Filecoin)):
+🎉 Woohoo! You are now running a Filecoin node and connected to the network. This is the anatomy of a basic node:
 [[/images/getting-started-node-diagram.png|Diagram of a single node and its components]]
 
 _Note: The daemon is now running indefinitely in its own Terminal (`Ctrl + C` to quit). To run other `go-filecoin` commands, you'll need to open a second Terminal tab or window (`Cmd + T` on Mac)._
-
-It may take several hours for your node to sync and validate the existing blockchain, during which you'll observe intense activity on one CPU core.
 
 _Need help? See [Troubleshooting & FAQ](Troubleshooting-&-FAQ) or [#fil-dev on Matrix chat](https://riot.im/app/#/room/#fil-dev:matrix.org)._
 
@@ -155,11 +154,12 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
     go-filecoin wallet balance ${WALLET_ADDR}
     ```
 
-🎉 Congrats, you're now connected to Filecoin! Your daemon is now busy syncing the chain, which can take several hours as of April 2019. To follow along, you can run:
+## Wait for chain sync
+🎉 Congrats, you're now connected to Filecoin! Your daemon is now busy syncing and validating the existing blockchain, which can take several hours as of April 2019. During this time, you'll observe intense activity on one CPU core. To follow along, you can run:
 ````Shell
 watch -n 10 'go-filecoin show block $(go-filecoin chain head | head -n 1)'
 ````
 
-After syncing is complete, you can begin mining or storing data on the Filecoin network! Next, choose your adventure: 
+After syncing is complete, you can begin mining or storing data on the Filecoin network! Choose your adventure: 
 - [Mining Filecoin](Mining-Filecoin)
 - [Storing Data](Storing-on-Filecoin)
