@@ -8,6 +8,7 @@ This guide provides an overview of how mining works, and a step-by-step of how t
 * [Set your price for storage](#set-your-price-for-storage)
 * [Accept a deal and get paid](#accept-a-deal-and-get-paid)
 * [Stop mining](#stop-mining)
+* [Advanced options](#advanced-options)
 
 ## <div id="what-is-mining" />What is mining?
 
@@ -95,3 +96,11 @@ You can also remove all data associated with your Filecoin node instance:
 ```Shell
 rm -rf ~/.filecoin
 ```
+## Advanced options
+
+#### Specify where client data is stored
+There are two ways to specify the location of the sector storage directory:
+* the `sectorbase.rootdir` config entry
+* the `--sectordir` option to `go-filecoin init`
+
+ If you don’t specify a location, data is stored in `$HOME/.filecoin_sectors` by default.
