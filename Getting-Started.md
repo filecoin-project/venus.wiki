@@ -158,6 +158,7 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
 🎉 Congrats, you're now connected to Filecoin! Your daemon is now busy syncing and validating the existing blockchain, which can take several hours as of April 2019. During this time, you'll observe intense activity on one CPU core. To watch your progress, run:
 ````Shell
 watch -n 10 'go-filecoin show block $(go-filecoin chain head | head -n 1)'
+# Mac users will need to install watch first: brew install watch
 ````
 
 After syncing is complete, you can begin mining or storing data on the Filecoin network! Choose your adventure: 
