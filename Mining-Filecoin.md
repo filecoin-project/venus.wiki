@@ -103,4 +103,9 @@ There are two ways to specify the location of the sector storage directory:
 * the `sectorbase.rootdir` config entry
 * the `--sectordir` option to `go-filecoin init`
 
- If you don’t specify a location, data is stored in `$HOME/.filecoin_sectors` by default.
+If you don’t specify a location, data is stored in a directory named `.filecoin_sectors` underneath the parent directory of the filecoin repo directory by default.
+```
+repo-dir-parent ($HOME by default)
+   repo-dir
+   .filecoin_sectors
+```
