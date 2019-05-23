@@ -69,6 +69,42 @@ You may see this error if you are building everything from source and not instal
 * **Proposing deal fails: error creating payment: context deadline exceeded**
     * Our best guess is that a prior message failed to be mined, but increased your actor's nonce. Tracking in [#1936](https://github.com/filecoin-project/go-filecoin/issues/1936). You probably need to re-init your node.
 
+* **Proposing deal fails: error sending proposal: context deadline exceeded**
+    * Deals are proposed directly to the miner in question (off-chain), so your node needs a direct connection to the miner, e.g. to create a payment channel. The miner is offline or otherwise inaccessible to you. Try another miner.
+    * The maximum piece (i.e. file) size must be less than the miner sector size, currently 256Mib.
+
+* **Proposing deal fails: error creating payment: context deadline exceeded**
+    
+    * Our best guess is that a prior message failed to be mined, but increased your actor's nonce. Tracking in [#1936](https://github.com/filecoin-project/go-filecoin/issues/1936). You probably need to re-init your node.
+    
+* **Why is my deal stuck in the `Staged` state?**
+
+    * **Was my piece too big?**
+      If a storage client C proposes a deal D with a miner M and that D references a piece P whose size is less than or equal to the size of M's staged sector, P will be transferred from C to M and M will write P to its staged sector. The state of D will be `Staged` at this point.
+
+      If the state does not equal `Staged` immediately after C proposes a deal with M and transfers the bytes, then P isn't "waiting to be sealed." This can happen if the size of P is larger than size of the sector. In the devnet/user cluster, that size I speak of is `266338304` bytes.
+      
+    * **At which point will the state of a deal move from `Staged` to `Posted`?**
+        If the state of deal D is `Staged`, then the miner has accepted piece P and written it to a staged sector S. **If M isn't using auto-sealing**, P will sit in S until M receives a new deal D2 proposal whose piece P2 is large enough such that size(P) + size(P2) >= free-space(S). When this happens, M will start sealing S. When sealing completes, the state of D will become `Posted`.
+
+* **Why hasn't my deal transitioned to `Posted`?**
+
+    * Before a deal can be `Posted`, the miner must accept the piece and write it to a staged sector (see above question for details). Some miners, including bootstrap nodes run by the Filecoin project, are configured to automatically do this at short intervals (this is called auto-sealing). However, it's entirely possible that the selected miner is (1) not using auto-sealing and (2) still waiting for new deals to fill the staged sector sufficient before sealing. In that case, there will be a delay before the deal becomes `Posted`.
+
+### Storage
+
+* **How can I make sure my piece is sealed immediately?**
+
+  * To ensure that your piece is sealed into a miner's staged sector immediately, the size of your piece should equal the sector size (in bytes). In the devnet/user cluster, this number is configured to be `266338304`.
+
+    To create such a piece and store its CID in `PIECE_1_CID`, a storage client can run the following commands:
+
+    ```
+    PIECE_1_PATH=$(mktemp)
+    dd if=/dev/urandom of="${PIECE_1_PATH}" bs=$((1024*1024)) count=254
+    PIECE_1_CID=$(./go-filecoin client import < ${PIECE_1_PATH})
+    ```
+
 ### Daemon won't start
 
 * If you see `Error: failed to load config file: failed to read config file at "~/.filecoin/config.json": invalid checksum` when trying to start a daemon, check that the defaultAddress and miner.address are correct in config.json.
