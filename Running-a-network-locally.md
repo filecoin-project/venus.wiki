@@ -65,18 +65,19 @@ and update the peerid associated with the miner.
 _Note: The following commands assume you are running inside of the `go-filecoin` source directory. Each block below is expected to be run in a different terminal window._
 
 ```
-go-filecoin $ ./go-filecoin init --genesisfile=./fixtures/genesis.car
-go-filecoin $ ./go-filecoin daemon
+./go-filecoin init --genesisfile=./fixtures/genesis.car
+./go-filecoin daemon
 ```
+In another terminal:
 ```
-go-filecoin $ mineraddr=$(jq -r '.Miners[0].Address' ./fixtures/gen.json)
-go-filecoin $ peerid=$(./go-filecoin --enc=json id | jq -r '.ID')
-go-filecoin $ ./go-filecoin config mining.minerAddress $mineraddr
-go-filecoin $ walletaddr=$(./go-filecoin --enc=json wallet import ./fixtures/0.key | jq -r '.Addresses[0]')
-go-filecoin $ ./go-filecoin config wallet.defaultAddress $walletaddr
-go-filecoin $ ./go-filecoin miner update-peerid --from $walletaddr --gas-price 0.001 --gas-limit=300 $mineraddr $peerid
-go-filecoin $ ./go-filecoin mining start
-go-filecoin $ ./go-filecoin wallet balance $walletaddr
+mineraddr=$(jq -r '.Miners[0].Address' ./fixtures/gen.json)
+peerid=$(./go-filecoin --enc=json id | jq -r '.ID')
+./go-filecoin config mining.minerAddress $mineraddr
+walletaddr=$(./go-filecoin --enc=json wallet import ./fixtures/0.key | jq -r '.Addresses[0]')
+./go-filecoin config wallet.defaultAddress $walletaddr
+./go-filecoin miner update-peerid --from $walletaddr --gas-price 0.001 --gas-limit=300 $mineraddr $peerid
+./go-filecoin mining start
+./go-filecoin wallet balance $walletaddr
 ```
 
 You should see a non-zero balance. Setting up additional miners can be achieved by following the standard method, and using this genesis node as a way to receive funds.
@@ -94,8 +95,8 @@ Localnet goes a bit further and handles the construction of miner nodes, which y
 You will need to build `localnet`, and it's only compatible with `go-filecoin` binaries built from the same commit. Building is easy though:
 
 ```
-go-filecoin $ cd tools/fast/bin/localnet
-localnet $ go build -o localnet main.go
+cd tools/fast/bin/localnet
+go build -o localnet main.go
 ```
 
 Using localnet is really simple. A few examples will showcase this:
