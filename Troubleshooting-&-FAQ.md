@@ -109,6 +109,13 @@ You may see this error if you are building everything from source and not instal
 
 * If you see `Error: failed to load config file: failed to read config file at "~/.filecoin/config.json": invalid checksum` when trying to start a daemon, check that the defaultAddress and miner.address are correct in config.json.
 
+### Can't get funds from faucet
+
+In order to get funds from the faucet, your node must be fully synced with the devnet. If you have just recently set up your node, it could be awhile before it finishes syncing -- hours or even days depending on network traffic.  Here is how to find out the syncing status of your node:
+
+1. See https://stats.kittyhawk.wtf for the current block height
+1. From a terminal, run:
+
 ### Issues connecting to a network
 * **How do I connect to the network?**
 
