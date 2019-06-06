@@ -33,7 +33,7 @@ Gengen uses a configuration file to describe the assets it will produce. The fil
   }]
 }
 ```
-_Note: A default configuration is provided in the [`go-filecoin/fixtures`](https://github.com/filecoin-project/go-filecoin/blob/master/fixtures/setup.json) directory_
+_Note: A default configuration is provided in the [`go-filecoin/fixtures/`](https://github.com/filecoin-project/go-filecoin/blob/master/fixtures/setup.json) directory_
 
 The `keys` property defines the number of wallets to create. This will produce a set of files `0.key...n.key`, where `n` is the value of `keys - 1`. The files will be produced in the working directory, but the output can be changed by providing the `-keypath` when running the `gengen` command.
 
@@ -65,15 +65,15 @@ and update the peerid associated with the miner.
 _Note: The following commands assume you are running inside of the `go-filecoin` source directory. Each block below is expected to be run in a different terminal window._
 
 ```
-./go-filecoin init --genesisfile=./fixtures/genesis.car
+./go-filecoin init --genesisfile=./fixtures/test/genesis.car
 ./go-filecoin daemon
 ```
 In another terminal:
 ```
-mineraddr=$(jq -r '.Miners[0].Address' ./fixtures/gen.json)
+mineraddr=$(jq -r '.Miners[0].Address' ./fixtures/test/gen.json)
 peerid=$(./go-filecoin --enc=json id | jq -r '.ID')
 ./go-filecoin config mining.minerAddress $mineraddr
-walletaddr=$(./go-filecoin --enc=json wallet import ./fixtures/0.key | jq -r '.Addresses[0]')
+walletaddr=$(./go-filecoin --enc=json wallet import ./fixtures/test/0.key | jq -r '.Addresses[0]')
 ./go-filecoin config wallet.defaultAddress $walletaddr
 ./go-filecoin miner update-peerid --from $walletaddr --gas-price 0.001 --gas-limit=300 $mineraddr $peerid
 ./go-filecoin mining start
