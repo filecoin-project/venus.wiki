@@ -125,9 +125,18 @@ go-filecoin config heartbeat.beatTarget "/dns4/stats-infra.kittyhawk.wtf/tcp/808
 ```
 Restart the currently running `go-filecoin daemon` process and then go to the [Network Stats](https://stats.kittyhawk.wtf/) and watch your node reach consensus with the rest of the network. 
 
+## Wait for chain sync
+🎉 Congrats, you're now connected to Filecoin! Your daemon is now busy syncing and validating the existing blockchain, which can take awhile -- hours or even days depending on network age and activity.
+
+During this time, you'll observe intense activity on one CPU core. Find out what the current block height is first by visiting the [Network Stats Page](https://stats.kittyhawk.wtf/). Then you can watch your node's syncing progress:
+````Shell
+watch -n 10 'go-filecoin show block $(go-filecoin chain head | head -n 1)'
+# Mac users will need to install watch first: brew install watch
+````
+
 ## Get FIL from the Filecoin faucet
 
-Before Filecoin nodes can participate in the marketplace, they will need some start-up filecoin tokens (FIL). Clients need FIL in their accounts to make storage deals with miners. Miners use FIL for collateral when initially pledging storage to the network.
+Once your chain has finished syncing, you will be able to use the faucet to get filecoin tokens (FIL). Before Filecoin nodes can participate in the marketplace, they will need some start-up FIL. Clients need FIL in their accounts to make storage deals with miners. Miners use FIL for collateral when initially pledging storage to the network.
 
 During early testing, you can obtain mock FIL from the Filecoin faucet. The "faucet" is thusly named because it drips (or pours) FIL into those who stick their wallets under it. Using mock FIL allows for preliminary testing of market dynamics without the requirement for any money to actually change hands.
 
@@ -153,13 +162,6 @@ All balances of FIL are stored in wallets. When a node is newly created, it will
     ```Shell
     go-filecoin wallet balance ${WALLET_ADDR}
     ```
-
-## Wait for chain sync
-🎉 Congrats, you're now connected to Filecoin! Your daemon is now busy syncing and validating the existing blockchain, which can take several hours as of April 2019. During this time, you'll observe intense activity on one CPU core. To watch your progress, run:
-````Shell
-watch -n 10 'go-filecoin show block $(go-filecoin chain head | head -n 1)'
-# Mac users will need to install watch first: brew install watch
-````
 
 After syncing is complete, you can begin mining or storing data on the Filecoin network! Choose your adventure: 
 - [Mining Filecoin](Mining-Filecoin)
