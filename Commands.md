@@ -34,7 +34,7 @@ go-filecoin show block <blockID> | jq
 # Create a miner
 # Requires the node be a part of a devnet that already has miners 
 # and no miner configured for this node yet.
-go-filecoin miner create 10 10 --gas-price 0 --gas-limit 300
+go-filecoin miner create 10 --gas-price 0 --gas-limit 300
 
 # Waits for the message to be included on chain, updates the minerAddress
 # in the node's config, and sets the peerid appropriately.
