@@ -109,8 +109,17 @@ You may see this error if you are building everything from source and not instal
 
 * If you see `Error: failed to load config file: failed to read config file at "~/.filecoin/config.json": invalid checksum` when trying to start a daemon, check that the defaultAddress and miner.address are correct in config.json.
 
-### Can't get funds from faucet
-See [Get FIL from the Filecoin Faucet](https://github.com/filecoin-project/go-filecoin/wiki/Getting-Started#get-fil-from-the-filecoin-faucet)
+### Problems caused by incomplete chain sync
+
+* **I requested funds from the faucet and I have a message CID , but there are no funds in my wallet.**
+
+    This is most likely because your node hasn't finished syncing the entire blockchain yet. When you use the faucet to receive funds, the faucet sends your node funds from another node. The funds are issued as a message which will be mined into a new block. The new block must be synced to your chain before your node can determine that you wallet has the balance. The message wait command is used to ensure that the message is 1) mined into a block 2) that you have that block synced to your chain. Since your faucet request is put on the latest block, if you don't have that block yet in your chain, the FIL won't appear in your wallet.
+
+    Currently chain syncing can be a little slow. The process of downloading all of the blocks is pretty quick, but the slowness comes when your node replays all messages in the block to ensure everything is valid. This process currently takes quite a long time. See [Get FIL from the Filecoin Faucet](https://github.com/filecoin-project/go-filecoin/wiki/Getting-Started#get-fil-from-the-filecoin-faucet) for how to check your node's sync progress.
+
+* **Message stays in wait state for a long time, go-filecoin message wait seems to hang**
+
+    Similarly to above, you can post any new message to the network before you have finished syncing the chain. You won't see the message until the chain is done syncing. See [Get FIL from the Filecoin Faucet](https://github.com/filecoin-project/go-filecoin/wiki/Getting-Started#get-fil-from-the-filecoin-faucet) for how to check your node's sync progress.
 
 ### Issues connecting to a network
 * **How do I connect to the network?**
