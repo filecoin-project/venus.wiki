@@ -65,6 +65,14 @@ Use these steps to install filecoin:
     cp go-filecoin $GOPATH/bin
     ```
 
+_If you run into an error: `panic: json: cannot unmarshal string into Go struct field .Power of type uint64` you will need to remove the `gen.json` file from the fixtures._
+
+```
+rm -f ./fixtures/{test,live}/gen.json
+```
+
+More info: Issue [#2859](https://github.com/filecoin-project/go-filecoin/issues/2859#issuecomment-497402147)
+
 ## Start running Filecoin
 
 1. If you have run go-filecoin before, remove existing Filecoin repo (**this will delete all previous filecoin data**):
