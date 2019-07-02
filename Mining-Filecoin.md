@@ -80,11 +80,25 @@ Let's set our price!
 
 ## Accept a deal and get paid
 
-Clients propose storage deals to miners who have enough storage and at a price that is lower than their willingness to pay.
+Clients propose storage deals to miners who have enough storage and at a price that is lower than their willingness to pay.  Currently, miners accept all deals that are proposed to them by clients with sufficient funds. Payment validation is done automatically so you don't have to take any action to accept a deal that pays you your asking price.  Deal payments are implemented using filecoin's builtin payment channels. Thus, miners are periodically credited funds in a payment channel throughout the lifetime of the deal.
 
-A few notes on the current implementation as of Dec 2018:
-- Currently, miners accept all deals that are proposed to them by clients with sufficient funds. Payment validation is done automatically so you don't have to take any action to accept a deal.
-- Deal payments and payment channels are implemented. Thus, miners are periodically credited funds in a payment channel throughout the lifetime of the deal.
+To see all deals your miner has made run `go-filecoin deals list --miner`.  You will see a list of meta data about deals looking something like this:
+```json
+{
+	"minerAddress": "t2mpmyigmpopcwguhe2tpdeonoppuht5mtvd2ljcq",
+	"pieceCid": {
+		"/": "QmbHmUVAkqZjQXgifDady7m5cYprX1fgtGaTYxUBBTX3At"
+	},
+	"proposalCid": {
+		"/": "zDPWYqFD8U3ktr58iiqWTwzEV3sKyz7SGQjLg1zKS1Mgpo5N2nr1"
+	},
+	"state": "staged"
+}
+```
+
+To get more information about a specific deal run `go-filecoin deals show <proposal-cid>`.  In the above example `<proposal-cid>` would be `zDPWYqFD8U3ktr58iiqWTwzEV3sKyz7SGQjLg1zKS1Mgpo5N2nr1`.  You can inspect a deal's state, how long the agreed storage period is, and how much you will get paid for honoring the deal.
+
+When the deal duration is up you can redeem your full payment by running `go-filecoin deals redeem <proposal-cid>` which will submit a message to the blockchain redeeming funds from the payment channel set up between you and your client.  Wait for the output message to be processed by the network and voila! You will now see the deal's payout in your wallet.
 
 ## Stop mining
 
