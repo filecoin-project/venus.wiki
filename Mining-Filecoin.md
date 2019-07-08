@@ -98,7 +98,7 @@ To see all deals your miner has made run `go-filecoin deals list --miner`.  You 
 
 To get more information about a specific deal run `go-filecoin deals show <proposal-cid>`.  In the above example `<proposal-cid>` would be `zDPWYqFD8U3ktr58iiqWTwzEV3sKyz7SGQjLg1zKS1Mgpo5N2nr1`.  You can inspect a deal's state, how long the agreed storage period is, and how much you will get paid for honoring the deal.
 
-When the deal duration is up you can redeem your full payment by running `go-filecoin deals redeem --gas-price 0.000001 <proposal-cid>` which will submit a message to the blockchain redeeming funds from the payment channel set up between you and your client.  Wait for the output message to be processed by the network and voila! You will now see the deal's payout in your wallet.
+When the deal duration is up you can redeem your full payment by running `go-filecoin deals redeem --gas-price=0.001 <proposal-cid>` which will submit a message to the blockchain redeeming funds from the payment channel set up between you and your client.  Wait for the output message to be processed by the network and voila! You will now see the deal's payout in your wallet.
 
 ## Stop mining
 
