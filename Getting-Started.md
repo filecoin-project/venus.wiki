@@ -47,7 +47,7 @@ Use these steps to install filecoin:
    - pkg-config
    - jq
 
-1. Find the latest git tag for the user devnet from the project [README](https://github.com/filecoin-project/go-filecoin#filecoin-go-filecoin) by clicking the badge (user devnet etc) that takes you to the release page (e.g., "0.1.4").
+1. Find the latest git tag for the user devnet from the project [README](https://github.com/filecoin-project/go-filecoin#filecoin-go-filecoin) by clicking the badge (user devnet etc) that takes you to the release page (e.g., "0.2.4").
 
 1. Ensure you have the correct code for joining the user devnet:
     ```shell
@@ -105,7 +105,7 @@ More info: Issue [#2859](https://github.com/filecoin-project/go-filecoin/issues/
     ```
 
 🎉 Woohoo! You are now running a Filecoin node and connected to the network. This is the anatomy of a basic node:
-[[/images/getting-started-node-diagram.png|Diagram of a single node and its components]]
+![Diagram of a single node and its components](./images/getting-started-node-diagram.png)
 
 _Note: The daemon is now running indefinitely in its own Terminal (`Ctrl + C` to quit). To run other `go-filecoin` commands, you'll need to open a second Terminal tab or window (`Cmd + T` on Mac)._
 

@@ -48,7 +48,7 @@ A prospective miner begins by choosing a sector size and pledging collateral. A 
 
 ## Explore mined blocks
 
-You can explore the Filecoin blockchain using the [Filecoin Block Explorer](http://nightly.kittyhawk.wtf:8000/), or via the command line.  For example, let's get the `blockID` of the very first block of the blockchain. This is known as the _head_.
+You can explore the Filecoin blockchain using the [Filecoin Block Explorer](http://user.kittyhawk.wtf:8000/), or via the command line.  For example, let's get the `blockID` of the very first block of the blockchain. This is known as the _head_.
 
 1. Show the chain head and copy the a block ID (there may be more than one):
     ```Shell    

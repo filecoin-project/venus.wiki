@@ -26,12 +26,12 @@ instructions for connecting your nodes to this network.
 Deployed from master by CI every day at 0600 UTC. **This network
 is for people contributing to `go-filecoin`. You should probably avoid it unless that describes you.**
 
-- Faucet: https://faucet.nightly.kittyhawk.wtf/
-- Dashboard: http://nightly.kittyhawk.wtf:8010/
-- Genesis File: https://genesis.nightly.kittyhawk.wtf/genesis.car
-- Block explorer: https://explorer.nightly.kittyhawk.wtf/
-- Prometheus Endpoint: http://nightly.kittyhawk.wtf:9082/metrics
-- Connected Nodes PeerID's: http://nightly.kittyhawk.wtf:9082/nodes
+- Faucet: [https://faucet.nightly.kittyhawk.wtf/](https://faucet.nightly.kittyhawk.wtf/)
+- Dashboard: [http://nightly.kittyhawk.wtf:8010/](http://nightly.kittyhawk.wtf:8010/)
+- Genesis File: [https://genesis.nightly.kittyhawk.wtf/genesis.car](https://genesis.nightly.kittyhawk.wtf/genesis.car)
+- Block explorer: [https://explorer.nightly.kittyhawk.wtf/](https://explorer.nightly.kittyhawk.wtf/)
+- Prometheus Endpoint: [http://nightly.kittyhawk.wtf:9082/metrics](http://nightly.kittyhawk.wtf:9082/metrics)
+- Connected Nodes PeerID's: [http://nightly.kittyhawk.wtf:9082/nodes](http://nightly.kittyhawk.wtf:9082/nodes)
 - Sector size: **1KiB**
 
 ### Test (for Infra and pre-release testing)
@@ -39,12 +39,12 @@ is for people contributing to `go-filecoin`. You should probably avoid it unless
 Deployed via CI by tagging a commit with `test-devnet-{d}.{d}.{d}` where d is a positive integer. **This network
 is for people working on infra or testing a pre-release. You should probably avoid it unless that describes you.**
 
-- Faucet: https://faucet.test.kittyhawk.wtf/
-- Dashboard: http://test.kittyhawk.wtf:8010/
-- Genesis File: https://genesis.test.kittyhawk.wtf/genesis.car
-- Block explorer: https://explorer.test.kittyhawk.wtf/
-- Prometheus Endpoint: http://test.kittyhawk.wtf:9082/metrics
-- Connected Nodes PeerID's: http://test.kittyhawk.wtf:9082/nodes
+- Faucet: [https://faucet.test.kittyhawk.wtf/](https://faucet.test.kittyhawk.wtf/)
+- Dashboard: [http://test.kittyhawk.wtf:8010/](http://test.kittyhawk.wtf:8010/)
+- Genesis File: [https://genesis.test.kittyhawk.wtf/genesis.car](https://genesis.test.kittyhawk.wtf/genesis.car)
+- Block explorer: [https://explorer.test.kittyhawk.wtf/](https://explorer.test.kittyhawk.wtf/)
+- Prometheus Endpoint: [http://test.kittyhawk.wtf:9082/metrics](http://test.kittyhawk.wtf:9082/metrics)
+- Connected Nodes PeerID's: [http://test.kittyhawk.wtf:9082/nodes](http://test.kittyhawk.wtf:9082/nodes)
 - Sector size: **256MiB**
 
 ## Configuration
