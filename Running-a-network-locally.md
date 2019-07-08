@@ -1,4 +1,4 @@
-# Setting up a localnet
+# Setting up a Localnet
 
 Sometime it can be helpful to setup a local network for testing, both in development or in play. There are currently
 two different ways to setup a network.

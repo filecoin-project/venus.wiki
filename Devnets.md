@@ -1,3 +1,5 @@
+# Join a Devnet
+
 There are currently 3 Filecoin developer networks (aka devnets) available for development and testing.
 
 Both are subject to _**frequent downtimes**_ for a variety of reasons, including bugs, breaking changes, or the polar vortex ⛄. There is no [SLA](https://en.wikipedia.org/wiki/Service-level_agreement); until we have a status page, please ping in [#fil-chat](https://github.com/filecoin-project/community#chat) if you would like to confirm status.
@@ -6,13 +8,13 @@ Both are subject to _**frequent downtimes**_ for a variety of reasons, including
 
 At the moment, **this is the network to use by default, for testing and experimenting**. Nodes are deployed from master manually.
 
-- NetworkStats: https://stats.kittyhawk.wtf
-- Faucet: http://user.kittyhawk.wtf:9797/
-- Dashboard: http://user.kittyhawk.wtf:8010/
-- Genesis File: http://user.kittyhawk.wtf:8020/genesis.car
-- Block explorer: http://user.kittyhawk.wtf:8000/
-- Prometheus Endpoint: http://user.kittyhawk.wtf:9082/metrics
-- Connected Nodes PeerID's: http://user.kittyhawk.wtf:9082/nodes
+- NetworkStats: [https://stats.kittyhawk.wtf](https://stats.kittyhawk.wtf)
+- Faucet: [http://user.kittyhawk.wtf:9797/](http://user.kittyhawk.wtf:9797/)
+- Dashboard: [http://user.kittyhawk.wtf:8010/](http://user.kittyhawk.wtf:8010/)
+- Genesis File: [http://user.kittyhawk.wtf:8020/genesis.car](http://user.kittyhawk.wtf:8020/genesis.car)
+- Block explorer: [http://user.kittyhawk.wtf:8000/](http://user.kittyhawk.wtf:8000/)
+- Prometheus Endpoint: [http://user.kittyhawk.wtf:9082/metrics](http://user.kittyhawk.wtf:9082/metrics)
+- Connected Nodes PeerID's: [http://user.kittyhawk.wtf:9082/nodes](http://user.kittyhawk.wtf:9082/nodes)
 - Git tag: `devnet-user`
 - Sector size: **256MiB**
 

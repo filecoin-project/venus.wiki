@@ -1,3 +1,5 @@
+# CLI Commands
+
 Run `go-filecoin --help` for a complete list of commands.
 
 This is a quick reference for some common operations.

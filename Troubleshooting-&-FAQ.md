@@ -1,4 +1,5 @@
-# Troubleshooting & FAQs
+# Troubleshooting & FAQ
+
 _Having trouble with `go-filecoin`? Here are some common errors (and their fixes), as well as answers to frequently asked questions._
 
 _Note: This wiki focuses on `go-filecoin`. For questions about the Filecoin Project at large, see the [Filecoin Project FAQ](https://filecoin.io/faqs/)._
