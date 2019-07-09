@@ -1,4 +1,4 @@
-# How to Connect Two Nodes Directly
+# How to Connect 2 Nodes Directly
 
 This guide is primarily for getting two nodes mining and connected to a swarm on a single machine, for local development. Some of the instructions can still apply to connecting to a devnet.
 
