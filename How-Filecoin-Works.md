@@ -1,5 +1,16 @@
 # How Filecoin Works
 
+## Table of Contents
+
+- [What is Filecoin?](#what-is-filecoin)
+    - [What's the connection between Filecoin and IPFS?](#whats-the-connection-between-filecoin-and-ipfs)
+- [Architecture Overview](#architecture-overview)
+    - [Filecoin as a decentralized storage solution](#filecoin-as-a-decentralized-storage-solution)
+    - [Filecoin as a blockchain](#filecoin-as-a-blockchain)
+    - [Core Concepts (TODO)](#core-concepts-todo)
+- [Further Reading](#further-reading)
+
+
 ## What is Filecoin?
 Filecoin is a decentralized storage network that turns the world’s unused storage into an algorithmic market, creating a permanent, decentralized future for the web. **Miners** earn the native protocol token (also called “filecoin”) by providing data storage and/or retrieval. **Clients** pay miners to store or retrieve data.
 
@@ -40,6 +51,7 @@ The Filecoin blockchain design has similarities to Ethereum: Filecoin _messages_
 - Storage Market
 
 ## Further Reading
-* [github.com/filecoin-project/specs](https://github.com/filecoin-project/specs)
-  * [storage-market.md](https://github.com/filecoin-project/specs/blob/master/storage-market.md)
-  * [retrieval-market.md](https://github.com/filecoin-project/specs/blob/master/retrieval-market.md)
+* [Filecoin Specification](https://github.com/filecoin-project/specs)
+  * [Storage Market](https://github.com/filecoin-project/specs/blob/master/storage-market.md)
+  * [Expected Consensus](https://github.com/filecoin-project/specs/blob/master/expected-consensus.md)
+  * [Filecoin Proofs](https://github.com/filecoin-project/specs/blob/master/proofs.md)

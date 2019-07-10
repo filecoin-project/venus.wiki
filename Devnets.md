@@ -4,6 +4,15 @@ There are currently 3 Filecoin developer networks (aka devnets) available for de
 
 Both are subject to _**frequent downtimes**_ for a variety of reasons, including bugs, breaking changes, or the polar vortex ⛄. There is no [SLA](https://en.wikipedia.org/wiki/Service-level_agreement); until we have a status page, please ping in [#fil-chat](https://github.com/filecoin-project/community#chat) if you would like to confirm status.
 
+## Table of Contents
+
+- [User](#user)
+- [Nightly](#nightly)
+- [Test (for Infra and pre-release testing)](#test-for-infra-and-pre-release-testing)
+- [Configuration](#configuration)
+- [Network Health](#network-health)
+
+
 ### User
 
 At the moment, **this is the network to use by default, for testing and experimenting**. Nodes are deployed from master manually.

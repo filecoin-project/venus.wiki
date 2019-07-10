@@ -2,7 +2,7 @@
 
 This guide provides an overview of how mining works, and a step-by-step of how to mine on the Filecoin network.
 
-## Table of contents
+## Table of Contents
 
 * [What is mining?](#what-is-mining)
 * [Start mining](#start-mining)

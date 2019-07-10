@@ -4,6 +4,18 @@ _Having trouble with `go-filecoin`? Here are some common errors (and their fixes
 
 _Note: This wiki focuses on `go-filecoin`. For questions about the Filecoin Project at large, see the [Filecoin Project FAQ](https://filecoin.io/faqs/)._
 
+## Table of Contents
+
+- [Installing from binary](#installing-from-binary)
+- [Downloading and building from source](#downloading-and-building-from-source)
+- [Mining and deals](#mining-and-deals)
+- [Storage](#storage)
+- [Daemon won't start](#daemon-wont-start)
+- [Problems caused by incomplete chain sync](#problems-caused-by-incomplete-chain-sync)
+- [Issues connecting to a network](#issues-connecting-to-a-network)
+- [Upgrading](#upgrading)
+
+
 ### Installing from binary
 
 * **Error: “go-filecoin” is damaged and can’t be opened. You should move it to the Trash." (MacOS) <br />**

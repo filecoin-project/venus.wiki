@@ -47,7 +47,7 @@ Use these steps to install filecoin:
    - pkg-config
    - jq
 
-1. Find the latest git tag for the user devnet from the project [README](https://github.com/filecoin-project/go-filecoin#filecoin-go-filecoin) by clicking the badge (user devnet etc) that takes you to the release page (e.g., "0.3.1").
+1. Find the latest git tag for the user devnet from the project [README](https://github.com/filecoin-project/go-filecoin#filecoin-go-filecoin) by clicking the badge (user devnet etc) that takes you to the release page (e.g., "0.3.2").
 
 1. Ensure you have the correct code for joining the user devnet:
     ```shell

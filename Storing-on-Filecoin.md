@@ -2,7 +2,7 @@
 
 This guide will show you how to store data on Filecoin by making storage deals with storage miners.
 
-## Table of contents
+## Table of Contents
 
 * [How to store on Filecoin](#how-to-store-on-filecoin)
 * [Test Filecoin with sample data](#test-filecoin-with-sample-data)

@@ -4,6 +4,12 @@ This guide is primarily for getting two nodes mining and connected to a swarm on
 
 Optionally, you could look at and modify your own copy of [this script](https://github.com/filecoin-project/go-filecoin/blob/master/functional-tests/retrieval), which sets up two local nodes and does a file store/retrieval.
 
+## Table of Contents
+
+- [Initial setup](#initial-setup)
+    - [Node 1](#node-1)
+    - [Node 2](#node-2)
+
 ## Initial setup
 
 First, set the location of the filecoin source (substitute the path with where ever your source tree is cloned):

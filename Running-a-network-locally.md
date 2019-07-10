@@ -1,10 +1,20 @@
 # Run a Local Network
 
-Sometime it can be helpful to setup a local network for testing, both in development or in play. There are currently
-two different ways to setup a network.
+Sometime it can be helpful to setup a local network for testing, both in development or in play. There are currently two different ways to setup a network.
 
 - Manually using the gengen tool
 - Automatically using localnet tool
+
+## Table of Contents
+
+ - [Manual network setup with gengen tool](#manual-network-setup-with-gengen-tool)
+    - [Configuration](#configuration)
+    - [Generated Output](#generated-output)
+    - [Using the output](#using-the-output)
+  - [Automatic network setup with localnet tool](#automatic-network-setup-with-localnet-tool)
+    - [Basic Usage](#basic-usage)
+    - [Regular Sectors](#regular-sectors)
+
 
 ## Manual network setup with gengen tool
 

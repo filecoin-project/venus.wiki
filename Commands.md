@@ -6,6 +6,17 @@ This is a quick reference for some common operations.
 
 Note that all CLI inputs specifying a price are interpreted in units of FIL.
 
+## Table of Contents
+
+- [Setup and Config](#setup-and-config)
+- [Network](#network)
+- [Data Structures](#data-structures)
+- [Mining](#mining)
+- [Storage: Make a deal](#storage-make-a-deal)
+- [Retrieval Mining](#retrieval-mining)
+- [Helpful Environmental Variables](#helpful-environmental-variables)
+
+
 ### Setup and Config
 ```sh
 rm -fr ~/.filecoin      # <== optional, in case you have a pre-existing install
