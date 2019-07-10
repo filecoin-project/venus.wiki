@@ -32,7 +32,7 @@ See [Devnets](Devnets) for links to dashboards on the nightly and infra/test dev
 
 In order to see your node's activity, configure your node to [stream its activity](Getting-Started#start-streaming-activity-from-your-node):
 
-```Shell
+```sh
 # User devnet
 go-filecoin config heartbeat.beatTarget "/dns4/stats-infra.kittyhawk.wtf/tcp/8080/ipfs/QmUWmZnpZb6xFryNDeNU7KcJ1Af5oHy7fB9npU67sseEjR"
 # Nightly devnet

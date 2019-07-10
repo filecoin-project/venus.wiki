@@ -14,19 +14,25 @@ Optionally, you could look at and modify your own copy of [this script](https://
 
 First, set the location of the filecoin source (substitute the path with where ever your source tree is cloned):
 
-`export GO_FILECOIN_PATH=$HOME/go/src/github.com/filecoin-project/go-filecoin`
+```sh
+export GO_FILECOIN_PATH=$HOME/go/src/github.com/filecoin-project/go-filecoin
+```
 
 ### Node 1
 
 Initialize go-filecoin in the default directory, and use the genesis file from go-filecoin source. These files will now be in $HOME/.filecoin
 
-```go-filecoin init --genesisfile ./fixtures/genesis.car```
+```sh
+go-filecoin init --genesisfile ./fixtures/genesis.car
+```
 
 Run the daemon: 
-```go-filecoin daemon```
+```sh
+go-filecoin daemon
+```
 
 Get the address of Node 1 with `go-filecoin id`:
-```
+```sh
 $ go-filecoin id
     {
 	"Addresses": [
@@ -41,7 +47,7 @@ $ go-filecoin id
 ```
 
 For convenience, copy-paste the first address to export as a shell variable:
-```
+```sh
 export NODE1_ADDR=/ip4/127.0.0.1/tcp/6000/ipfs/QmVk7A2vEBFr9GyKyQ3wvDmTWj8M4H3jubHUDc3CktdoXL    
 ```
 
@@ -50,12 +56,13 @@ This assumes you wish to run two nodes on the same machine for development/testi
 
 In another terminal, choose where you want the second node's repo directory to be, and supply this to the intialization script with the `--repodir` option. (You can also set the `FIL_PATH` environment variable as an alternative to using the `--repodir` option everywhere).
 
-```
+```sh
 go-filecoin init --genesisfile $GO_FILECOIN_PATH/fixtures/genesis.car --repodir=$HOME/.filecoin2
 ```
 
 Edit the `config.json` file and change the values for api.address and swarm.address to be different from the defaults (which are in use by the first node):
-```
+
+```json
        "api": {                                                                                                                                                            
                 "address": "/ip4/127.0.0.1/tcp/3453",                                                                                                                       
                 "accessControlAllowOrigin": [//^^^^ change this to a different port/value                                                                                                                              
@@ -80,12 +87,14 @@ Edit the `config.json` file and change the values for api.address and swarm.addr
 ```
 
 Now you can launch the daemon (in a new terminal):
-```
+
+```sh
 go-filecoin daemon --repodir=$HOME/.filecoin2
 ```
 
 Get the address of Node 2:
-```
+
+```sh
 $ go-filecoin id --repodir=$HOME/.filecoin2
     {
    	"Addresses": [
@@ -101,12 +110,14 @@ $ export NODE2_ADDR=/ip4/127.0.0.1/tcp/6001/ipfs/QmXcUJ7YoFQEY7w8bpxuFvQtY9VHUkY
 ```
 
 Now connect Node 2 to Node 1 using the address retrieved for Node 1:
-```
+
+```sh
 go-filecoin swarm connect $NODE1_ADDR --repodir=$HOME/.filecoin2
 ```
 
 You should be able to see who connected peers are:
-```
+
+```sh
 # Peers of node 1
 go-filecoin swarm peers
 /ip4/127.0.0.1/tcp/6001/ipfs/QmXcUJ7YoFQEY7w8bpxuFvQtY9VHUkYfx6AZW6Bi2MDFbs

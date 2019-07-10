@@ -27,7 +27,7 @@ We put together a folder of [sample data](https://github.com/filecoin-project/sa
 
 Before storing data on the Filecoin network, you'll first need to import the data into your local Filecoin node:
 
-```Shell
+```sh
 # Start by creating a simple .txt file
 echo "Hi my name is $USER"> hello.txt
 
@@ -41,8 +41,10 @@ export CID=`go-filecoin client import ./hello.txt`
 # RETURN VAL: "Hi my name is user1"
 go-filecoin client cat $CID
 ```
+
 You can also import and view files from your computer:
-```Shell
+
+```sh
 # Import an image from the sample data. Returns
 # its CID which you'll need for the next step.
 export CID=`go-filecoin client import ~/Desktop/sample-data-master/camel.jpg`
@@ -60,11 +62,13 @@ go-filecoin client cat <CID> | wc -c
 -->
 
 To see all available asks, run this command: 
-```Shell
+```sh
 go-filecoin client list-asks --enc=json | jq
 ```
+
 You should see a list of asks, nicely formatted as JSON objects:
-```Shell
+
+```json
 {
   "Miner": "fcqxvnl37zdv8clc26j6r43zn8md7tc2mrfx77vru",
   "Price": "2.5",
@@ -82,7 +86,7 @@ Now, let's propose a storage deal. You'll need to include these 4 parameters:
 * `<ask>` ID of the ask, also from `list-asks` (usually 0)
 * `<duration>` how long you want to store (in # of ~30sec blocktimes). For example, storing for 1 day (2 blocks/min * 60 min/hr * 24 hr/day) = 2880 blocks.
 
-```Shell
+```sh
 go-filecoin client propose-storage-deal <miner> <data> <ask> <duration>
 ```
 
@@ -95,7 +99,8 @@ As part of negotiating the deal, your `propose-storage-deal` command will automa
 Data is automatically transferred to a staging area via the underlying [bitswap](https://github.com/ipfs/specs/tree/master/bitswap) mechanism (implementation from IPFS) of Filecoin. Miners will now be required to store your files on their machines and begin the sealing/proving process. Under the hood, filecoin miners automatically fire off a sealing process at some configured interval (default 120 seconds) to take all data in the miner's staging area and seal it into the miner's pledged storage sectors.  Your deal status will move to "staged" at this point.  After sealing is complete and the miner posts its commitment to the chain your deal status will move to "posted".
 
 Check your deal state with:
-```Shell
+
+```sh
 go-filecoin client query-storage-deal <dealID>
 ```
 
@@ -105,7 +110,7 @@ After the deal status becomes "posted, you will have successfully stored your da
 
 Before data can be retrieved from a sealed sector, the sector must be unsealed. At present, the sealing and unsealing processed are artificially fast so it will take around 5-10 minutes for you to retrieve a piece of data after you request it. Note that when Filecoin is working "for real," this number may be much longer.
 
-```Shell
+```sh
 # Retrieve your data, using the address of the
 # miner you made a deal with and the <CID> of the data.
 go-filecoin retrieval-client retrieve-piece <minerAddress> <CID> # can take a minute

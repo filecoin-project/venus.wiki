@@ -74,12 +74,14 @@ and update the peerid associated with the miner.
 
 _Note: The following commands assume you are running inside of the `go-filecoin` source directory. Each block below is expected to be run in a different terminal window._
 
-```
+```sh
 ./go-filecoin init --genesisfile=./fixtures/test/genesis.car
 ./go-filecoin daemon
 ```
+
 In another terminal:
-```
+
+```sh
 mineraddr=$(jq -r '.Miners[0].Address' ./fixtures/test/gen.json)
 peerid=$(./go-filecoin --enc=json id | jq -r '.ID')
 ./go-filecoin config mining.minerAddress $mineraddr
@@ -104,7 +106,7 @@ Localnet goes a bit further and handles the construction of miner nodes, which y
 
 You will need to build `localnet`, and it's only compatible with `go-filecoin` binaries built from the same commit. Building is easy though:
 
-```
+```sh
 cd tools/fast/bin/localnet
 go build -o localnet main.go
 ```
@@ -113,7 +115,8 @@ Using localnet is really simple. A few examples will showcase this:
 
 ### Basic Usage
 When using all the default flags, localnet will use the `go-filecoin` binary located in the project directory under `filecoin-project/go-filecoin`. It will default to our small sectors, creating five miners. The `-shell` flag tells localnet to create an additional node and launches your shell with `go-filecoin` setup correctly in your path, ready to use. The node will already be connect to all the miners and have 100,000 FIL in its default wallet.
-```
+
+```sh
 localnet $ ./localnet -shell
 ```
 
@@ -121,7 +124,7 @@ localnet $ ./localnet -shell
 Using regular sized sectors with localnet can be incredibly taxing on a system and should probably be avoided
 on laptops due to the number of miners running. The overall miner count can be reduced from the default `5` by passing the `-miner-count` flag.
 
-```
+```sh
 localnet $ ./localnet -small-sectors=false -miner-count=2 -shell
 ```
 

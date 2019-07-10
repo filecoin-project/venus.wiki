@@ -34,7 +34,7 @@ This is due to an out-of-sync Xcode/command line tools installation (see [golang
 
 * **$GOPATH or $PATH errors such as "panic: exec: gx-go executable file is not found in $PATH"<br />**
 Make sure that the deps step ran successfully. If for example you are on a Mac and you installed go and rust with brew, GOPATH isn't explicitly set for you, the binaries will be installed in `/usr/local/opt/go/libexec/bin`, and also your default GOPATH is `~/go/`. Check your path and make sure all the go bin paths are there, and if not, add them:
-    ```
+    ```sh
     export PATH=${PATH}:/usr/local/opt/go/libexec/bin:~/go/bin
     ```
     Then retry `go run ./build/*.go deps` before retrying the build.
@@ -53,7 +53,7 @@ If you encounter an error while running install, i.e. `/System/Library/Framework
 
 * **Can't build OS X Mojave `fatal error: 'stdio.h' file not found`**
 You may see this error if you are building everything from source and not installing anything with homebrew, for example, when building go-secp256k1:
-    ```
+    ```sh
     go get -u github.com/ipsn/go-secp256k1
     #github.com/ipsen/go-secp256k1
     In file included from ../../ipsn/go-secp256k1/secp256.go:17
@@ -112,7 +112,7 @@ You may see this error if you are building everything from source and not instal
 
     To create such a piece and store its CID in `PIECE_1_CID`, a storage client can run the following commands:
 
-    ```
+    ```sh
     PIECE_1_PATH=$(mktemp)
     dd if=/dev/urandom of="${PIECE_1_PATH}" bs=$((1024*1024)) count=254
     PIECE_1_CID=$(./go-filecoin client import < ${PIECE_1_PATH})
@@ -142,7 +142,7 @@ You may see this error if you are building everything from source and not instal
 * **I'm receiving a lot of errors when I connect to user-devnet or test-devnet**
 
     Seeing an error such as
-    ```
+    ```text
     code not at same version: GIT_SHA does not match DIFFERENT_GIT_SHA, disconnecting from peer: 
     ```
     or seeing a lot of errors during validation of blocks during chain syncing means that your binary or source code is not at the correct version for the devnet you'd like to join. To join a devnet, download the latest release for that devnet in the [Releases](https://github.com/filecoin-project/go-filecoin/releases) section of the repository and follow the directions in [Getting Started](#Getting-Started) sections of the wiki.
