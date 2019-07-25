@@ -14,6 +14,7 @@ _Note: This wiki focuses on `go-filecoin`. For questions about the Filecoin Proj
 - [Problems caused by incomplete chain sync](#problems-caused-by-incomplete-chain-sync)
 - [Issues connecting to a network](#issues-connecting-to-a-network)
 - [Upgrading](#upgrading)
+- [Known Issues](#known-issues)
 
 
 ### Installing from binary
@@ -152,3 +153,4 @@ You may see this error if you are building everything from source and not instal
 * **How do I upgrade my version of go-filecoin?<br />**
 To upgrade `go-filecoin`, you will need to re-run the full download and build process in [README.md](https://github.com/filecoin-project/go-filecoin/blob/master/README.md). In the future, we plan to add automatic updating ([#8](https://github.com/filecoin-project/go-filecoin/issues/8)).
 
+### Known Issues
