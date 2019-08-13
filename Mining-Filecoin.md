@@ -27,7 +27,7 @@ In the current implementation, we focus mostly on storage miners. A storage mine
 
 ## Start mining
 
-After daemon has finished syncing the chain, you can create a miner and start mining.
+After daemon has finished syncing and validating the chain, you can create a miner and start mining.
 
 Mining blocks on the Filecoin network requires committing storage capacity to the network. Blocks are mined, and block rewards earned, in proportion to the amount of storage committed.
 
