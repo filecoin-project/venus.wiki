@@ -28,7 +28,7 @@ Coming soon.
   - Fire up your terminal (_Terminal.app_ on MacOS) and `cd` into your newly created `filecoin` directory.
   - Create a directory for proofs parameters and fetch them via `paramfetch`:
     ```sh
-    mkdir -p /tmp/filecoin-proof-parameters
+    mkdir -p /var/tmp/filecoin-proof-parameters
     ./paramfetch -a -v
     # be warned, this can take a long time
     ```
