@@ -29,7 +29,7 @@ Coming soon.
   - Create a directory for proofs parameters and fetch them via `paramfetch`:
     ```sh
     mkdir -p /var/tmp/filecoin-proof-parameters
-    ./paramfetch -a -v
+    ./paramfetch
     # be warned, this can take a long time
     ```
   - Add `go-filecoin` to your path by opening the `filecoin` folder inside your Terminal and running:
