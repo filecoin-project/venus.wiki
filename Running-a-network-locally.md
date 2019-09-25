@@ -1,6 +1,4 @@
 ### This page has moved! 
 
-#### Visit [docs.filecoin.io/go-filecoin-tutorial/Running-a-network-locally.html](https://docs.filecoin.io/go-filecoin-tutorial/Running-a-network-locally.html) 
-
- :feet:  
+#### Visit [Running-a-network-locally at docs.filecoin.io](https://docs.filecoin.io/go-filecoin-tutorial/Running-a-network-locally.html).
 

@@ -1,6 +1,5 @@
 ### This page has moved! 
 
-#### Visit [docs.filecoin.io/go-filecoin-tutorial/](https://docs.filecoin.io/go-filecoin-tutorial/Home.html) 
+#### Visit [the go-filecoin-tutorial at docs.filecoin.io](https://docs.filecoin.io/go-filecoin-tutorial/Home.html).
 
- :feet:  
 
