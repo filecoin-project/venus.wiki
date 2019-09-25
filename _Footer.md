@@ -1,1 +1,7 @@
-_See something missing? Have tips to share? [File an issue](https://github.com/filecoin-project/go-filecoin/issues/new), and we'll follow up as soon as possible. (If you have write permission in this repo, feel free to edit directly.)_
+***
+
+:rainbow: Community members can now click on :pencil: `Suggest an Edit` links at [docs.filecoin.io](https://docs.filecoin.io) above to file PRs.
+
+:bulb: Or report issues and suggest improvements in the [filecoin-project/docs](https://github.com/filecoin-project/docs) Github repo.  
+
+:wrench: Filecoin Developers can still update the [Troubleshooting & FAQ](Troubleshooting-&-FAQ) page on this Wiki.
